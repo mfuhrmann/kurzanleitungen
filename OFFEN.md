@@ -7,7 +7,6 @@ Am besten mit dem Spiel in der Hand nachsehen und dann abhaken.
 
 - [ ] **Kitchen Rush:** Aktionen gegen den Spielplan und die Szenario-Seiten.
 - [ ] **Rivals:** Explosive-Karten: „Danach uninstallen, oberste Interface-Karte ansehen und installieren“ (Stelle im Scan unleserlich).
-- [ ] **Eter:** Illusion (Anleitung S. 7, im Scan schlecht lesbar).
 - [ ] **Star Trek Solo:** Endwertung, wenn der Computer Burnham spielt: „1 SP je Dilithium“ (Symbol im Scan unklar).
 
 ## Entscheidungen
