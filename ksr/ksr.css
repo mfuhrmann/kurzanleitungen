@@ -1,0 +1,41 @@
+/* KSR – Kurzspielregel-Layout: A4 quer, 2 A5-Panels pro Blatt.
+   Pro Spiel anpassbar über die Variablen in :root (z. B. in einem eigenen
+   <style>-Block nach dem <link> auf diese Datei). */
+:root {
+  --ksr-fs: 7.6pt;       /* Grundschrift */
+  --ksr-lh: 1.22;        /* Zeilenhöhe */
+  --ksr-fs-head: 8.6pt;  /* graue Kopfleiste */
+  --ksr-fs-h2: 8.4pt;    /* Zwischenüberschrift */
+  --ksr-fs-h3: 7.8pt;
+}
+@page { size: A4 landscape; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: "Liberation Sans", Arial, Helvetica, sans-serif; font-size: var(--ksr-fs); line-height: var(--ksr-lh); }
+.sheet { width: 297mm; height: 210mm; display: flex; page-break-after: always; overflow: hidden; }
+.sheet:last-child { page-break-after: auto; }
+.panel { width: 148.5mm; height: 210mm; padding: 6mm 6.5mm 5mm 6.5mm; overflow: hidden; position: relative; }
+.panel + .panel { border-left: 0.3pt dashed #999; }
+.head { background: #d9d9d9; border: 0.6pt solid #000; text-align: center; font-weight: bold; font-size: var(--ksr-fs-head); padding: 1mm; margin-bottom: 1.6mm; }
+h2 { font-size: var(--ksr-fs-h2); font-style: italic; margin: 2.2mm 0 0.8mm; border-bottom: 0.5pt solid #000; }
+h2:first-of-type { margin-top: 0.5mm; }
+h3 { font-size: var(--ksr-fs-h3); margin: 1.4mm 0 0.4mm; }
+p { margin: 0.5mm 0; }
+ul, ol { margin: 0.4mm 0; padding-left: 4.2mm; }
+li { margin: 0.2mm 0; }
+ul.dia { list-style: none; padding-left: 3.8mm; }
+ul.dia > li::before { content: "♦"; margin-left: -3.6mm; width: 3.6mm; display: inline-block; font-size: 6.5pt; }
+ul.arr { list-style: none; padding-left: 4mm; }
+ul.arr > li::before { content: "➡"; margin-left: -4mm; width: 4mm; display: inline-block; }
+.box { border: 0.6pt solid #000; padding: 1mm 1.6mm; margin: 1.2mm 0; }
+.grey { background: #efefef; }
+.note { font-style: italic; color: #333; }
+table { border-collapse: collapse; width: 100%; margin: 0.8mm 0; }
+td, th { border: 0.5pt solid #000; padding: 0.5mm 1mm; vertical-align: top; text-align: left; }
+th { background: #e4e4e4; }
+.k { white-space: nowrap; font-weight: bold; }
+u { text-decoration-thickness: 0.5pt; }
+.flow { font-family: "Liberation Mono", monospace; font-size: 6.6pt; line-height: 1.15; margin: 0.8mm 0; white-space: pre; }
+.foot { position: absolute; left: 6.5mm; right: 6.5mm; bottom: 4mm; border-top: 0.5pt solid #000; font-size: 6.4pt; padding-top: 0.6mm; color: #333; }
+.two { display: flex; gap: 2mm; }
+.two > div { flex: 1; }
