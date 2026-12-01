@@ -66,3 +66,11 @@ ksr/build.sh */*_ksr*.html
 ```
 
 Drucken: beidseitig, **Wenden an der kurzen Kante**, 100 %. Danach falten oder schneiden.
+
+## Weitere Kurzspielregeln
+
+Viele gute Kurzspielregeln (meist eine A4-Seite) gibt es bei
+[hall9000.de](https://www.hall9000.de/php/ksr_index.php), darunter auch zu
+7 Wonders Duel (+ Pantheon), Beer & Bread, Carnival of Monsters, Clank!,
+Codenames, El Dorado, El Grande, Faraway, Fischen, Harmonies, Hellapagos,
+Jekyll vs Hyde, King of Tokyo, Pandemie, Sky Team und Stadt der Spione.
