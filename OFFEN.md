@@ -8,9 +8,7 @@ Am besten mit dem Spiel in der Hand nachsehen und dann abhaken.
 
 ## Kartentexte, die nur stichprobenartig geprüft sind
 
-- [ ] **Pandemie:** Texte der 7 Rollen gegen die Rollenkarten.
 - [ ] **Kitchen Rush:** Aktionen gegen den Spielplan und die Szenario-Seiten.
-- [ ] **Quicksand:** Sanduhr-Reihenfolge (L/M/S) in der Level-Tabelle (in der Anleitung nur als Bilder).
 - [ ] **Rivals:** Explosive-Karten: „Danach uninstallen, oberste Interface-Karte ansehen und installieren“ (Stelle im Scan unleserlich).
 - [ ] **Eter:** Illusion (Anleitung S. 7, im Scan schlecht lesbar).
 - [ ] **Star Trek Solo:** Endwertung, wenn der Computer Burnham spielt: „1 SP je Dilithium“ (Symbol im Scan unklar).
