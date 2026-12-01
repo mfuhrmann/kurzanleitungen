@@ -5,7 +5,6 @@ Am besten mit dem Spiel in der Hand nachsehen und dann abhaken.
 
 ## Am Material nachsehen
 
-- [ ] **Gnomen-Parlament:** Sind permanente Gesetze wirklich **blau** und Einmalgesetze **gelb**? Steht auf den Endekarten „Spielende“? (So steht es jetzt in der KSR, nur aus den Bildern der Anleitung abgeleitet.)
 - [ ] **Céna:** Erkennt man die drei empfohlenen Objective Cards für die erste Partie an „6“, Flasche und „odd“?
 - [ ] **Little Soldiers:** Mortar shot: Welche Reichweite (gelbe oder rote Cord)? Ist sie auf dem Mortar token abgebildet?
 - [ ] **Lone Wolves:** Haben die Narbenplättchen je nach Art eine eigene Farbe auf der Vorderseite? Falls ja, könnte das in die Tabelle.
