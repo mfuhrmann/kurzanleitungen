@@ -5,7 +5,6 @@ Am besten mit dem Spiel in der Hand nachsehen und dann abhaken.
 
 ## Am Material nachsehen
 
-- [ ] **Little Soldiers:** Mortar shot: Welche Reichweite (gelbe oder rote Cord)? Ist sie auf dem Mortar token abgebildet?
 - [ ] **Lone Wolves:** Haben die Narbenplättchen je nach Art eine eigene Farbe auf der Vorderseite? Falls ja, könnte das in die Tabelle.
 
 ## Kartentexte, die nur stichprobenartig geprüft sind
