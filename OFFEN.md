@@ -6,7 +6,6 @@ Am besten mit dem Spiel in der Hand nachsehen und dann abhaken.
 ## Kartentexte, die nur stichprobenartig geprüft sind
 
 - [ ] **Kitchen Rush:** Aktionen gegen den Spielplan und die Szenario-Seiten.
-- [ ] **Star Trek Solo:** Endwertung, wenn der Computer Burnham spielt: „1 SP je Dilithium“ (Symbol im Scan unklar).
 
 ## Entscheidungen
 
