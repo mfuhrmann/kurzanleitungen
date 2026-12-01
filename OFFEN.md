@@ -3,9 +3,6 @@
 Diese Punkte ließen sich nicht sicher aus den Regelheften klären.
 Am besten mit dem Spiel in der Hand nachsehen und dann abhaken.
 
-## Am Material nachsehen
-
-
 ## Kartentexte, die nur stichprobenartig geprüft sind
 
 - [ ] **Kitchen Rush:** Aktionen gegen den Spielplan und die Szenario-Seiten.
