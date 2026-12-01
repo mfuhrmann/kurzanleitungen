@@ -20,11 +20,6 @@ Am besten mit dem Spiel in der Hand nachsehen und dann abhaken.
 - [ ] **Eter:** Illusion (Anleitung S. 7, im Scan schlecht lesbar).
 - [ ] **Star Trek Solo:** Endwertung, wenn der Computer Burnham spielt: „1 SP je Dilithium“ (Symbol im Scan unklar).
 
-## Nicht gegen eine Regel geprüft
-
-- [ ] **Colt Express, Teil „10 Jahre“:** Es gibt keine deutsche Regel; Begriffe hast du bestätigt, die Regeln selbst sind nicht gegengelesen.
-- [ ] **Abomination:** Begegnungs-Einträge ab S. 10 fehlen im Scan (die KSR verweist nur darauf).
-
 ## Entscheidungen
 
 - [ ] **Little Soldiers:** Book 3 (Missionen) bewusst nicht in der KSR?
