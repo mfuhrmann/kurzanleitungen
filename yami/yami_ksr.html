@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Yami – Kurzspielregel</title>
 <link rel="stylesheet" href="../ksr/ksr.css">
-<style>:root { --ksr-fs: 9.6pt; --ksr-lh: 1.26; --ksr-fs-head: 10.2pt; --ksr-fs-h2: 10.2pt; --ksr-fs-h3: 9.6pt; }</style>
+<style>:root { --ksr-fs: 9pt; --ksr-lh: 1.22; --ksr-fs-head: 9.6pt; --ksr-fs-h2: 9.6pt; --ksr-fs-h3: 9pt; }</style>
 </head>
 <body>
 
@@ -32,14 +32,18 @@
   </ol>
   <p class="note">Bei 2 Spielern: 2-player board. Automa: 6 Karten verdeckt als Stapel links, 4 offen daneben (die „river“). Der Startspieler bekommt den <b>Kakapo</b> und ist Leader.</p>
 
-  <h2>Kommunikation</h2>
-  <p>Bei allem mit dem Symbol „nicht sprechen“: <b>Schweigen.</b> Über Hand oder Absichten nie reden. Nur über das <b>Platzieren</b> der Spirit tiles darf man sprechen.</p>
+  <h2>Kanten-Bedingungen der Mission tiles</h2>
+  <table>
+    <tr><td class="k">Colour</td><td>farbige Kante: angrenzendes Spirit tile in dieser Farbe.</td></tr>
+    <tr><td class="k">Number− / +</td><td>Zahl an der Kante: Spirit tile mit Wert ≤ (−) bzw. ≥ (+) dieser Zahl.</td></tr>
+    <tr><td class="k">Player</td><td>Meeple-Symbol: Vor der Mission stellt einer seinen Adventurer meeple drauf (Einigung ohne Absprache über Hand oder Absichten). Daneben muss das Spirit tile zu <b>seiner</b> Spirit card liegen; den Stich muss er nicht gewinnen, Power zählt auch. Danach Meeple weg.</td></tr>
+  </table>
   <h2>Icon index (später)</h2>
   <table>
     <tr><td class="k">Totem</td><td>1 Power space auf dem Game board freischalten.</td></tr>
-    <tr><td class="k">White Envelope</td><td>Umschlag mit dem Buchstaben öffnen ⇒ Power tile. <b>Vor jeder Mission</b> Power tiles auf freigeschaltete Power spaces legen.</td></tr>
+    <tr><td class="k">White Envelope</td><td>Umschlag mit dem Buchstaben öffnen ⇒ Power tile. <b>Vor jeder Mission</b> Power tiles auf freigeschaltete Power spaces legen. Jedes Power tile max. 1× pro Runde, mehrere pro Runde möglich. Einsatz gemeinsam entscheiden.</td></tr>
     <tr><td class="k">Castle</td><td>1 <b>Power token</b>: jederzeit in einer Mission auf ein freies Feld eines Power tile legen ⇒ aktiv. Bleibt für die ganze Kampagne.</td></tr>
-    <tr><td class="k">Whirlpool</td><td>Ein Spirit tile darf ihn überdecken: Token weg, jeder wirft 1 Handkarte verdeckt ab.</td></tr>
+    <tr><td class="k">Whirlpool</td><td>Ein Spirit tile darf ihn überdecken: Token weg, jeder wirft 1 Handkarte verdeckt ab. Hat danach jemand zu wenig Karten für einen Stich ⇒ Mission gescheitert.</td></tr>
     <tr><td class="k">Mist</td><td>überdecken ⇒ Token weg, der nächste Stich beginnt wenn möglich mit seiner Farbe. Mehrere gleichzeitig ⇒ eine ihrer Farben wählen.</td></tr>
   </table>
   <p class="note">Whirlpool und Mist neben einem Mission tile müssen fürs Umschließen mit abgedeckt werden.</p>
@@ -50,6 +54,8 @@
 <div class="panel">
   <div class="head">Yami – KSR (Seite 2 von 2)</div>
 
+  <h2>Kommunikation</h2>
+  <p>Bei allem mit dem Symbol „nicht sprechen“: <b>Schweigen.</b> Über Hand oder Absichten nie reden. Nur über das <b>Platzieren</b> der Spirit tiles darf man sprechen.</p>
   <h2>Runde (max. 7 pro Mission)</h2>
   <h3>1. Stich (Trick phase): Decision card bestimmen</h3>
   <ul class="dia">
@@ -63,11 +69,12 @@
     <li>Das Spirit tile mit Farbe und Zahl der Decision card nehmen und gemeinsam platzieren.</li>
     <li>Innerhalb des <b>12 × 12</b>-Rasters, nur auf leere Felder (Rock-Symbol zählt als leer), Vorder- oder Rückseite frei, beliebig gedreht. Gelegte Tiles nicht verschieben (außer per Power).</li>
     <li>Passt das Spirit tile nirgends mehr hin ⇒ Mission gescheitert.</li>
+    <li>Ist das Tile schon (per Power) gelegt und kein anderes wählbar ⇒ kein Tile, weiter mit 4.</li>
   </ul>
   <h3>4. Sieg prüfen</h3>
   <ul class="dia">
     <li>Jedes Mission tile muss an <b>allen Seitenkanten</b> von Spirit tiles umschlossen sein (Ecken egal).</li>
-    <li><b>Farbige Kanten</b> eines Mission tile: Das angrenzende Spirit tile muss diese Farbe haben, sonst scheitert die Mission.</li>
+    <li>Alle <b>Kanten-Bedingungen</b> der Mission tiles erfüllt (Seite 1), sonst scheitert die Mission.</li>
     <li>Nicht geschafft und &lt; 7 Runden ⇒ der Stichgewinner beginnt die nächste Runde. Nach 7 Runden ⇒ gescheitert.</li>
   </ul>
 
@@ -83,8 +90,10 @@
     <li>Erfolg oder nicht: nächstes Kästchen auf dem <b>Moon Path</b> (Score pad, von links) abhaken.</li>
     <li><b>Moon Phase</b>-Symbol abgehakt ⇒ passenden <b>schwarzen Envelope</b> öffnen, das Moon tile auf sein Feld am Game board. Seine Nachteile <b>summieren sich und gelten bis Spielende</b>.</li>
     <li><b>Stern</b> auf dem Missionsfeld abhaken, wenn in <b>≤ 5 Runden</b> geschafft. Mission 22 vor Ende des Moon Path ⇒ zusätzlich die 2 Sterne jedes noch nicht abgehakten Moon-Path-Felds.</li>
+    <li>Belohnung zwischen zwei Missionen (Kingdom map) erst, wenn <b>beide</b> geschafft sind.</li>
+    <li>Mission 22: Für jede geschaffte Mission 10, 15, 20 deren Holo-Mission-tiles (H1, H2, H3) weglassen.</li>
     <li><b>Red Envelope</b> erst nach geschaffter Mission 22 öffnen.</li>
-    <li>Belohnungen, Night mode, Water/Corrupted Forest: <b>Travel Journal</b> und Icon index, nur auf Anweisung.</li>
+    <li>Belohnungen, Night mode, Water/Contaminated forest: <b>Travel Journal</b> und Icon index, nur auf Anweisung.</li>
   </ul>
 </div>
 </div>
