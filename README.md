@@ -54,7 +54,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `too-many-bones/` | Too Many Bones |
 | `troublezrun/` | Troublezrun! Die Rache des Jellynators (2 Seiten) |
 | `under-falling-skies/` | Under Falling Skies |
-| `yami/` | Yami (2 Seiten, EN) |
+| `yami/` | Yami (2 Seiten, EN) + Vorlesetexte (Intro und Missionen, deutsch) |
 
 Jeder Spielordner enthält nur die KSR (`.html` = Quelle, `.pdf` = Druckdatei).
 Die Original-Regelhefte liegen in `../erklaerbaer/regelwerke/`.
