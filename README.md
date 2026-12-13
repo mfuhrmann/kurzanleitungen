@@ -48,7 +48,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `so-kleever/` | So Kleever! (2 Seiten) | |
 | `stadt-der-spione/` | Stadt der Spione: Estoril 1942 | |
 | `star-realms/` | Star Realms (2 Seiten) | |
-| `startrek/` | Star Trek: Captain's Chair, 2 Spieler und Solo | |
+| `startrek/` | Star Trek: Captain's Chair, 2 Spieler und Solo, Referenzblatt (Begriffe) | |
 | `tax-the-rich/` | Tax the Rich | |
 | `tenby/` | Tenby (Hauptregel + Optionen + Solo) | |
 | `tin-realm/` | Tin Realm (2 Seiten) | |
