@@ -37,6 +37,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `lost-lights/` | Lost Lights (2 Seiten) | |
 | `magic-maze/` | Magic Maze | |
 | `moon-colony-bloodbath/` | Moon Colony Bloodbath | |
+| `moytura/` | Moytura (Grundspiel, EN) | |
 | `organ-attack/` | Organ Attack! (2 Seiten, für Erstspiel) | ✓ Dez. 2026 |
 | `pandemic/` | Pandemie (Neuauflage 2013, 7 Rollen) | |
 | `quicksand/` | Quicksand mit Level-Tabelle (2 Seiten) | |
