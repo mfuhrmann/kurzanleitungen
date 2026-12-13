@@ -6,6 +6,9 @@
 #   -c   nur prüfen, kein PDF erzeugen
 #   -n   PDF in Lesereihenfolge (nicht ausgeschossen, nur für Bildschirm)
 #
+# Variante <body class="a4hoch">: A4 hoch, 2 Spalten je Seite, nie ausgeschossen.
+# Drucken: beidseitig, Wenden an der LANGEN Kante.
+#
 # Das PDF landet neben der HTML-Datei (gleicher Name, .pdf), ausgeschossen
 # für beidseitigen Druck: je 4 Seiten => vorne [4|1], hinten [2|3].
 # Nur 2 Seiten => 1 Blatt einseitig [1|2], ohne Umstellung.
@@ -18,7 +21,7 @@ while [[ ${1:-} == -[cn] ]]; do
   case $1 in -c) check_only=1 ;; -n) impose=0 ;; esac; shift
 done
 if [[ $# -eq 0 ]]; then
-  sed -n '2,13p' "$0" | sed 's/^# \{0,1\}//'
+  sed -n '2,16p' "$0" | sed 's/^# \{0,1\}//'
   exit 2
 fi
 
@@ -36,7 +39,8 @@ read -r -d '' CHECK_JS <<'EOF' || true
 addEventListener('load', () => {
   const mm = 96 / 25.4, out = [];
   const sh = document.querySelector('.sheet');
-  if (sh && Math.abs(sh.getBoundingClientRect().width - 297 * mm) > 2) {
+  const w = sh ? sh.getBoundingClientRect().width : 0;
+  if (sh && Math.abs(w - 297 * mm) > 2 && Math.abs(w - 210 * mm) > 2) {
     document.body.setAttribute('data-ksr-report', 'NOCSS'); return;
   }
   document.querySelectorAll('.sheet').forEach((s, si) => {
@@ -66,6 +70,7 @@ read -r -d '' IMPOSE_JS <<'EOF' || true
   const old = [...document.querySelectorAll('.sheet')];
   const ps = [...document.querySelectorAll('.sheet > .panel')];
   if (ps.length <= 2) return;  // 1 Blatt, einseitig: nichts umzustellen
+  if (document.body.classList.contains('a4hoch')) return;  // A4 hoch: Lesereihenfolge
   while (ps.length % 4) { const e = document.createElement('div'); e.className = 'panel'; ps.push(e); }
   const anchor = old[0], made = [];
   const sheet = (a, b) => {
@@ -128,7 +133,11 @@ for src in "$@"; do
     "$CHROME" --headless --disable-gpu --no-pdf-header-footer \
       --print-to-pdf="$pdf" "file://$tmp" 2>/dev/null
     rm -f "$tmp"
-    if [[ $impose -eq 1 && $(grep -c 'class="panel"' "$abs") -le 2 ]]; then
+    if grep -q '<body[^>]*class="[^"]*a4hoch' "$abs"; then
+      n=$(grep -c 'class="sheet"' "$abs")
+      if [[ $n -le 1 ]]; then echo "   -> ${pdf#"$PWD"/}  (A4 hoch, 1 Seite)"
+      else echo "   -> ${pdf#"$PWD"/}  (A4 hoch, $n Seiten: beidseitig, Wenden an der langen Kante)"; fi
+    elif [[ $impose -eq 1 && $(grep -c 'class="panel"' "$abs") -le 2 ]]; then
       echo "   -> ${pdf#"$PWD"/}  (1 Blatt, einseitig drucken)"
     elif [[ $impose -eq 1 ]]; then
       echo "   -> ${pdf#"$PWD"/}  (ausgeschossen: beidseitig, Wenden an der kurzen Kante)"

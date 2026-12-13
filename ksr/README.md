@@ -3,6 +3,11 @@
 Gemeinsames Layout und Build-Skript für deutsche Kurzspielregeln (KSR) zu Brettspielen.
 **A4 quer, 2 A5-Seiten pro Blatt** zum Falten oder Schneiden. Schwarz-weiß und druckfreundlich.
 
+**Variante A4 hoch:** `<body class="a4hoch">` macht aus jedem `.sheet` eine A4-Seite im Hochformat,
+seine 2 Panels werden zu 2 Spalten. Kein Ausschießen, nichts zu falten oder zu drehen.
+Drucken: beidseitig, **Wenden an der langen Kante**. Erstes Beispiel: `../moytura/moytura_ksr.html`.
+Die Überlauf-Prüfung zählt dann Spalten statt Seiten.
+
 ## Dateien
 
 | Datei | Zweck |

@@ -1,4 +1,5 @@
 /* KSR – Kurzspielregel-Layout: A4 quer, 2 A5-Panels pro Blatt.
+   Variante <body class="a4hoch">: A4 hoch, die 2 Panels eines .sheet sind 2 Spalten.
    Pro Spiel anpassbar über die Variablen in :root (z. B. in einem eigenen
    <style>-Block nach dem <link> auf diese Datei). */
 :root {
@@ -39,3 +40,11 @@ u { text-decoration-thickness: 0.5pt; }
 .foot { position: absolute; left: 6.5mm; right: 6.5mm; bottom: 4mm; border-top: 0.5pt solid #000; font-size: 6.4pt; padding-top: 0.6mm; color: #333; }
 .two { display: flex; gap: 2mm; }
 .two > div { flex: 1; }
+
+/* Variante A4 hoch: jedes .sheet ist eine A4-Seite (hoch), seine 2 Panels sind Spalten.
+   Kein Ausschießen, beidseitig drucken mit Wenden an der langen Kante. */
+@page hoch { size: A4 portrait; margin: 0; }
+body.a4hoch .sheet { width: 210mm; height: 297mm; page: hoch; }
+body.a4hoch .panel { width: 105mm; height: 297mm; padding: 8mm 5mm 7mm 6mm; }
+body.a4hoch .panel + .panel { border-left: 0.3pt solid #bbb; padding-left: 5mm; padding-right: 6mm; }
+body.a4hoch .foot { left: 6mm; right: 5mm; bottom: 5mm; }
