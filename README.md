@@ -27,7 +27,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `harmonies/` | Harmonies + Naturgeister + Solo (2 Seiten) | |
 | `hellapagos/` | Hellapagos + They're No Longer Alone (2 Seiten) | |
 | `icecool/` | ICECOOL + ICECOOL2 + Kombinationen | |
-| `inheritors/` | Inheritors (2 Seiten, EN) | ✓ Dez. 2026 |
+| `inheritors/` | Inheritors (4 Seiten, EN) | ✓ Dez. 2026 |
 | `jekyll-hyde/` | Jekyll & Hyde vs Scotland Yard (2 Seiten, 1 Blatt einseitig) | |
 | `keep-the-heroes-out/` | Keep the Heroes Out! | |
 | `king-of-tokyo/` | King of Tokyo (2 Seiten) | |
