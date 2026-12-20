@@ -1,7 +1,7 @@
-/* Captain's Chair: Begriffe in den Farben des Materials hinterlegen.
-   Leisten: Forschung blau, Einfluss gelb, Militär rot.
-   Kartentypen: Ort grün, Begegnung hell-lila (Regelheft S. 4). */
-.fo, .ei, .mi, .ort, .beg {
+/* Captain's Chair: Begriffe in den Farben des Materials.
+   Spezialisierungen (Leisten) hell hinterlegt: Forschung blau, Einfluss gelb, Militär rot.
+   Kartentypen als Schild wie auf der Karte (Farben gemessen im Regelheft S. 4). */
+.fo, .ei, .mi, .per, .fra, .sch, .ver, .beg, .zwi, .ort {
   padding: 0 0.5mm; border-radius: 0.8mm;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
@@ -9,5 +9,12 @@
 .fo  { background: #c9def5; }
 .ei  { background: #fbe9a0; }
 .mi  { background: #f5c3bd; }
-.ort { background: #c3e6cf; }
-.beg { background: #e6d2ee; }
+
+.per, .fra, .sch, .ver, .beg, .zwi, .ort { color: #fff; font-weight: normal; border-radius: 1.2mm; padding: 0 0.4mm; }
+.per { background: #b09038; }
+.fra { background: #004078; }
+.sch { background: #484848; }
+.ver { background: #683080; }
+.beg { background: #b080b0; }   /* Karte: #c098c0, etwas dunkler für weiße Schrift */
+.zwi { background: #b03020; }
+.ort { background: #007838; }
