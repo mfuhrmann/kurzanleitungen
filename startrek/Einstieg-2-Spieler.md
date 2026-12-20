@@ -145,11 +145,10 @@ Reserve und Entwicklungen zählen nicht. Alles andere zählt:
 
 1. **Schließe früh 1 Mission ab.** Ohne Mission zählen Fokus-Symbole 0 SP.
 2. **Befördere früh eine starke Person** zum Brückenoffizier. Meist geht das über dein Start-Schiff.
-3. **Lies jede Karte erst, wenn du sie spielst.** Lerne das Deck nicht vorher auswendig.
-4. **Zähle die Aktions-Chips.** Viele Operationen kosten keinen Chip. Spiele zuerst die kostenlosen.
-5. **Lege Chips auf die Karte**, für die du sie verbrauchst. So vergisst du nichts.
-6. **Werde Zwischenfälle los**, sobald du kannst. Wer beim Brand mehr hat, verliert.
-7. **Lege Ruhm klug** (Aufräumen c): auf eine Karte, die dein Gegner nicht braucht.
-8. **Achte auf leere Sternzeit-Karten.** Wer den letzten Ruhm nimmt, gibt die Karte dem Gegner. Der säubert dann in seinem Zug Auslage und/oder Neutrale Zone.
-9. **Erhaltene Karten oben aufs Deck** legen, wenn du sie im nächsten Zug brauchst. Sonst auf die Ablage.
-10. **Spielt die erste Partie offen.** Erklärt euch laut, was ihr tut. Das hilft beim Lernen.
+3. **Zähle die Aktions-Chips.** Viele Operationen kosten keinen Chip. Spiele zuerst die kostenlosen.
+4. **Lege Chips auf die Karte**, für die du sie verbrauchst. So vergisst du nichts.
+5. **Werde Zwischenfälle los**, sobald du kannst. Wer beim Brand mehr hat, verliert.
+6. **Lege Ruhm klug** (Aufräumen c): auf eine Karte, die dein Gegner nicht braucht.
+7. **Achte auf leere Sternzeit-Karten.** Wer den letzten Ruhm nimmt, gibt die Karte dem Gegner. Der säubert dann in seinem Zug Auslage und/oder Neutrale Zone.
+8. **Erhaltene Karten oben aufs Deck** legen, wenn du sie im nächsten Zug brauchst. Sonst auf die Ablage.
+9. **Spielt die erste Partie offen.** Erklärt euch laut, was ihr tut. Das hilft beim Lernen.
