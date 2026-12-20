@@ -15,9 +15,11 @@ Seitenangaben (S. x) beziehen sich auf die **Haupt-Anleitung**.
 ### Die 3 Ressourcen (S. 8)
 | Ressource | Woher? | Wofür? |
 |---|---|---|
-| Dilithium (lila) | allgemeiner Vorrat | Kosten von Operationen |
+| Dilithium (pink) | allgemeiner Vorrat | Kosten von Operationen |
 | Latinum (gold) | allgemeiner Vorrat | Kosten von Operationen |
-| Ruhm (blau) | **immer von der obersten Sternzeit-Karte** (im Abspann: aus dem Vorrat) | 1 SP am Ende. Joker: 1 Ruhm = 1 Latinum **oder** 2 Dilithium |
+| Ruhm (blau) | **immer von der obersten Sternzeit-Karte** (im Abspann: aus dem Vorrat) | 1 SP am Ende. Ersatz beim Bezahlen (siehe unten) |
+
+**Ruhm als Ersatz (S. 8):** Musst du bezahlen, darfst du statt 1 Latinum **oder** statt 2 Dilithium je 1 Ruhm abgeben. Auch für nur 1 Dilithium, aber kein Wechselgeld. Nie umgekehrt.
 
 ### Die 3 Spezialisierungen (S. 17)
 Forschung (blau), Einfluss (gelb), Militär (rot). Jede Leiste geht von 0 bis 15.
