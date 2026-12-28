@@ -47,7 +47,7 @@
   <h2>Aufbau</h2>
   <ol>
     <li><b>Spielplan</b> quer zwischen euch. Jede Seite hat eigenes Lager, Brauerei, Bäckerei und 6 Ausbau-Slots (am Planrand). Äcker und Fluss teilt ihr.</li>
-    <li>60 <b>Karten</b> mischen, verdeckt als Zugstapel an den See legen. Daneben Platz für den Ablagestapel lassen (wird gemischt, wenn der Zugstapel leer ist), ebenso bei den 3 Tauschkarten-Feldern.</li>
+    <li>60 <b>Karten</b> mischen, verdeckt als Zugstapel an den See legen. Daneben Platz für den Ablagestapel lassen, ebenso bei den 3 Tauschkarten-Feldern.</li>
     <li><b>Vorrat</b> bilden: Wasser (blau), Weizen (gelb), Gerste (braun), Roggen (orange), Hopfen (grün).</li>
     <li><b>Jahresmarker</b> auf das erste Feld der Kalenderleiste.</li>
     <li>Wer zuerst dran sein möchte, nimmt die <b>Windmühle</b> (Holzfigur).</li>
@@ -56,15 +56,16 @@
   <h2>Ablauf eines Jahres</h2>
   <table>
     <tr><th style="width:16%">Phase</th><th style="width:40%">Fruchtbar: Jahr 1, 3, 5</th><th>Trocken: Jahr 2, 4, 6</th></tr>
-    <tr><td class="k">a) Saat</td><td>Äcker auffüllen (<b>grüne</b> Zahl am Holzschild): Weizen 7, Gerste 8, Roggen 6, Hopfen 6</td><td>Äcker <b>genau</b> auf die <b>rote</b> Zahl bringen, Überschuss in den Vorrat: Weizen 5, Gerste 4, Roggen 4, Hopfen 4</td></tr>
-    <tr><td></td><td colspan="2">In jedem Jahr: <b>alles</b> Wasser aus dem Vorrat in den Fluss. Reicht der Vorrat nicht, nur so viel hinlegen, wie da ist.</td></tr>
+    <tr><td class="k" rowspan="2">a) Saat</td><td>Äcker auffüllen (<b>grüne</b> Zahl am Holzschild): Weizen 7, Gerste 8, Roggen 6, Hopfen 6</td><td>Äcker <b>genau</b> auf die <b>rote</b> Zahl bringen, Überschuss in den Vorrat: Weizen 5, Gerste 4, Roggen 4, Hopfen 4</td></tr>
+    <tr><td colspan="2">In jedem Jahr: <b>alles</b> Wasser aus dem Vorrat in den Fluss. Reicht der Vorrat nicht, nur so viel hinlegen, wie da ist.</td></tr>
     <tr><td class="k">b) Karten</td><td>Je 5 Karten ziehen (Windmühle zuerst)</td><td>Eigene <b>Erntekarten</b> vom Vorjahr <b>zurück auf die Hand</b>, dann auf 5 auffüllen (Windmühle zuerst). 3 Karten offen als <b>Tauschkarten</b> auslegen</td></tr>
     <tr><td class="k">c) Aktionen</td><td>Windmühle 1 Zug, andere Person 1 Zug, dann <b>Kartenhände tauschen</b>. Wiederholen, bis alle Karten gespielt sind</td><td>Abwechselnd je 1 Zug (Windmühle beginnt), bis alle Karten gespielt sind. <b>Kein Handtausch</b>, aber Tauschkarten möglich (siehe unten)</td></tr>
-    <tr><td class="k">d) Mühle</td><td colspan="2">Wer <b>weniger</b> Zutaten im Lager hat, bekommt die Windmühle. Gleichstand: wer sie in diesem Jahr nicht hatte.</td></tr>
-    <tr><td></td><td>Erntekarten bleiben liegen</td><td>Tauschkarten und alle Erntekarten auf den Ablagestapel</td></tr>
-    <tr><td></td><td colspan="2">Jahresmarker 1 Feld weiter. Erreicht er das Münzsymbol, endet das Spiel.</td></tr>
+    <tr><td class="k" rowspan="3">d) Mühle</td><td colspan="2">Wer <b>weniger</b> Zutaten auf den Lagerplätzen hat, bekommt die Windmühle. Gleichstand: wer sie in diesem Jahr nicht hatte.</td></tr>
+    <tr><td>Erntekarten bleiben liegen</td><td>Tauschkarten und alle Erntekarten auf den Ablagestapel</td></tr>
+    <tr><td colspan="2">Jahresmarker 1 Feld weiter. Erreicht er das Münzsymbol, endet das Spiel.</td></tr>
   </table>
   <p><b>Tauschkarte nutzen (nur trocken):</b> Lege eine Handkarte offen auf ein Tauschkarten-Feld und spiele die Karte von dort <b>sofort</b>. Deine Handkarte ist nun selbst Tauschkarte.</p>
+  <p><b>Zugstapel leer?</b> Ablagestapel mischen, er ist der neue Zugstapel.</p>
   <div class="foot">Kurzspielregel nach Deep Print Games / Pegasus „Beer &amp; Bread“ (v1.0, 2022). Inoffiziell, ohne Gewähr.</div>
 </div>
 
@@ -86,33 +87,33 @@
 
   <h3>B) Produktion und Verkauf</h3>
   <ul class="dia">
-    <li>Bierkarte auf deine <b>Brauerei</b>, Brotkarte auf deine <b>Bäckerei</b>. Dort darf jeweils nur <b>1 Karte</b> liegen: Ist das Gebäude belegt, musst du erst reinigen (C).</li>
-    <li>Alle Zutaten des Rezeptbereichs aus dem Lager in den Vorrat legen. Sonst ist B nicht erlaubt.</li>
+    <li>Bierkarte auf deine <b>Brauerei</b>, Brotkarte auf deine <b>Bäckerei</b>. Je Gebäude nur <b>1 Karte</b> (mehr nur mit Ausbau): Ist es voll, musst du erst reinigen (C).</li>
+    <li>Alle Zutaten des Rezeptbereichs aus dem Lager in den Vorrat legen. Hast du nicht alle, ist B mit dieser Karte nicht erlaubt.</li>
     <li>Karte umdrehen: Sie ist <b>verkauft</b>, bleibt aber bis zur Reinigung liegen.</li>
   </ul>
 
   <h3>C) Ausbau und Reinigung</h3>
   <ul class="dia">
     <li><b>Ausbau:</b> Karte so unter den Spielplan schieben, dass nur der Ausbaubereich herausschaut, am Slot mit dem gleichen Symbol. Beliebig viele je Slot, alle wirken.</li>
-    <li><b>Danach reinigen:</b> verkaufte Karten von Brauerei <b>und</b> Bäckerei verdeckt und aufgefächert neben deinen Marktplatz (Brunnen) legen.</li>
+    <li><b>Danach reinigen:</b> verkaufte Karten von Brauerei <b>und</b> Bäckerei verdeckt und aufgefächert neben deinen Marktplatz (Brunnen) legen. C geht auch, wenn dort nichts liegt.</li>
   </ul>
 
   <h2>Die 6 Ausbau-Slots</h2>
   <table>
     <tr><th style="width:18%">Symbol</th><th>Vorteil und Hinweise zum Kartentext</th></tr>
     <tr><td class="k">Sonne</td><td><b>Karten und Jahre.</b> Eine „auf den Kopf gedrehte“ Karte wandert beim Handtausch mit, nur du darfst sie spielen.</td></tr>
-    <tr><td class="k">Sichel</td><td><b>Mehr Zutaten.</b> „Beim Ernten“ gilt nur bei Aktion A. Ende der Saatphase: Windmühle sammelt zuerst. Acker leer, aber „auch dann einsammeln“: aus dem Vorrat.</td></tr>
+    <tr><td class="k">Sichel</td><td><b>Mehr Zutaten.</b> „Beim Ernten“ gilt nur bei Aktion A. „Ende der Saatphase“: Windmühle zuerst. „Auch dann, wenn keine übrig“: aus dem Vorrat.</td></tr>
     <tr><td class="k">Sack</td><td><b>Lagerplätze.</b> Auf freie Wasserplätze darfst du jederzeit Wasser umlagern.</td></tr>
-    <tr><td class="k">Kochmütze</td><td><b>Brauen und Backen.</b> 1 Karte mehr je Gebäude; Zutaten ersetzen (kombinierbar).</td></tr>
+    <tr><td class="k">Kochmütze</td><td><b>Brauen und Backen.</b> Platz für 1 Karte mehr (nur im <b>gezeigten</b> Gebäude) oder Zutaten ersetzen (mehrfach und kombiniert erlaubt).</td></tr>
     <tr><td class="k">Besen</td><td><b>Reinigung.</b> Gilt schon im selben Zug, aber nicht am Spielende.</td></tr>
     <tr><td class="k">Münzen</td><td><b>Extramünzen am Spielende.</b> „2 für Bier oder Brot“: nicht aufteilen. „Mehr Karten“: Gleichstand reicht nicht.</td></tr>
   </table>
-  <p>„Einsammeln“ heißt: von Acker oder Fluss, nur was da ist. Details: Regelheft S. 10–11.</p>
+  <p>„Einsammeln“ ist Pflicht: von Acker oder Fluss, nur was da ist. „Lager zu voll?“ gilt auch hier. Details: Regelheft S. 10–11.</p>
 
   <h2>Spielende nach Jahr 6</h2>
   <ol>
     <li>Münzen aller verkauften Karten (auch der noch auf Brauerei und Bäckerei) für <b>Bier</b> und <b>Brot getrennt</b> zählen, Extramünzen dazu.</li>
-    <li>Die <b>niedrigere</b> Summe ist dein Endergebnis, das höhere Endergebnis gewinnt. Beispiel: Bier 24, Brot 26 ⇒ 24.</li>
+    <li>Die <b>niedrigere</b> Summe ist dein Endergebnis, das höhere Endergebnis gewinnt.</li>
   </ol>
   <p><b>Gleichstand:</b> höhere andere Warenart, dann wer die Windmühle <b>nicht</b> hat.</p>
 </div>
