@@ -9,7 +9,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `abomination/` | Abomination: The Heir of Frankenstein | |
 | `age-of-galaxy/` | Age of Galaxy | |
 | `among-cultists/` | Among Cultists | |
-| `beer-bread/` | Beer & Bread (2 Seiten) | |
+| `beer-bread/` | Beer & Bread (2 Seiten) | ✓ Dez. 2026 |
 | `carnival-of-monsters/` | Carnival of Monsters (2 Seiten) | |
 | `cena/` | Céna (2 Seiten, EN) | |
 | `clank/` | Clank! A Deck-Building Adventure | |
