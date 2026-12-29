@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <title>Ghost Lift – Kurzspielregel</title>
 <link rel="stylesheet" href="../ksr/ksr.css">
-<style>:root { --ksr-fs: 10.2pt; --ksr-lh: 1.28; --ksr-fs-head: 10.8pt; --ksr-fs-h2: 10.8pt; --ksr-fs-h3: 10.2pt; }</style>
+<style>
+:root { --ksr-fs: 10pt; --ksr-lh: 1.25; --ksr-fs-head: 10.6pt; --ksr-fs-h2: 10.2pt; --ksr-fs-h3: 9.6pt; }
+svg.skz { display: block; width: 118mm; margin: 1mm auto; }
+</style>
 </head>
 <body>
 
@@ -12,79 +15,72 @@
 
 <!-- Panel 1 -->
 <div class="panel">
-  <div class="head">Ghost Lift (Engames) – KSR (Seite 1 von 2)</div>
-  <p><b>2–6 Spieler · 15–30 Min. · Ablegespiel.</b> Werdet eure Handkarten los. Wer am Rundenende noch Karten hat, wird von Geistern heimgesucht. <b>Wer zu oft heimgesucht wird, verliert, alle anderen gewinnen.</b></p>
-  <p class="note">Material: 60 Karten 1–10 (je 6×), Indicator mit Nadel Up/Down, 60 Ghost Tokens (je Zahl 6, Vorderseite weiß, Rückseite grün).</p>
+  <div class="head">Ghost Lift – Aufbau und Zug (3–6 Personen)</div>
+  <p><b>2–6 Personen · 15–30 Min.</b> Werde deine Handkarten los. Wer am Rundenende noch Karten hat, wird von Geistern heimgesucht. <b>Wer zu oft heimgesucht wird, verliert, alle anderen gewinnen.</b></p>
+  <p>60 Karten: die Zahlen 1–10, je 6-mal. Manche tragen ein Symbol: <b>Up</b> (Pfeil nach oben: alle 1er, einige 3/7/9) oder <b>Down</b> (Pfeil nach unten: alle 10er, einige 2/4/8).</p>
 
-  <h2>Aufbau (3–6 Spieler)</h2>
+  <h2>Aufbau</h2>
+  <svg class="skz" viewBox="0 0 440 112" font-family="Liberation Sans, Arial" text-anchor="middle" font-size="10.5"><rect x="8" y="6" width="96" height="74" rx="4" fill="none" stroke="#000" stroke-dasharray="4 3"/><rect x="32" y="22" width="30" height="42" rx="3" fill="#fff" stroke="#000"/><text x="40" y="35" font-size="12" font-weight="bold">4</text><rect x="46" y="22" width="30" height="42" rx="3" fill="#fff" stroke="#000"/><text x="54" y="35" font-size="12" font-weight="bold">4</text><text x="56" y="94" font-weight="bold">Center Cards</text><text x="56" y="107">(zu Beginn nur 1)</text><path d="M122 66 A34 34 0 0 1 190 66 Z" fill="#fff" stroke="#000"/><path d="M156 66 L178 46" stroke="#000" stroke-width="3"/><text x="136" y="61">Down</text><text x="180" y="61" font-weight="bold">Up</text><text x="156" y="94" font-weight="bold">Indicator</text><text x="156" y="107">Nadel auf Up</text><rect x="212" y="22" width="30" height="42" rx="3" fill="#fff" stroke="#000"/><text x="220" y="35" font-size="12" font-weight="bold">1</text><rect x="226" y="22" width="30" height="42" rx="3" fill="#fff" stroke="#000"/><text x="234" y="35" font-size="12" font-weight="bold">1</text><rect x="268" y="22" width="30" height="42" rx="3" fill="#fff" stroke="#000"/><text x="276" y="35" font-size="12" font-weight="bold">5</text><rect x="310" y="22" width="30" height="42" rx="3" fill="#fff" stroke="#000"/><text x="318" y="35" font-size="12" font-weight="bold">7</text><text x="276" y="94" font-weight="bold">Revealed Row</text><text x="276" y="107">3 Stapel, je Zahl einer</text><rect x="372" y="19" width="30" height="42" rx="3" fill="#777" stroke="#000"/><rect x="376" y="22" width="30" height="42" rx="3" fill="#777" stroke="#000"/><text x="390" y="94" font-weight="bold">Deck</text><text x="390" y="107">verdeckt</text></svg>
   <ol>
-    <li>Alle Karten mischen, je <b>6</b> auf die Hand, Rest als verdeckter Stapel in die Mitte.</li>
-    <li>1 Karte offen in die Mitte = erste <b>Center Card</b>. Indicator daneben: Zahl <b>1–5 ⇒ Up</b>, <b>6–10 ⇒ Down</b> (Symbole dieser Karte ignorieren).</li>
-    <li><b>Revealed Row:</b> Karten vom Stapel aufdecken, bis <b>3 verschiedene Zahlen</b> daliegen. Gleiche Zahlen leicht versetzt stapeln.</li>
-    <li>Ghost Tokens nach Zahlen sortiert bereit. Wer sich zuletzt erschreckt hat, beginnt.</li>
+    <li>Karten mischen, jeder bekommt <b>6</b>. Der Rest ist das verdeckte <b>Deck</b>.</li>
+    <li>1 Karte vom Deck offen in die Mitte: die erste <b>Center Card</b>. Nadel des <b>Indicators</b> stellen: Zahl <b>1–5 ⇒ Up</b>, <b>6–10 ⇒ Down</b>. Nur dieses eine Mal zählt ein Symbol auf der Karte nicht.</li>
+    <li><b>Revealed Row:</b> Karten vom Deck aufdecken, bis <b>3 verschiedene Zahlen</b> liegen. Gleiche Zahlen versetzt aufeinander, alle sichtbar.</li>
+    <li><b>Ghost Tokens</b> (Geister, vorne weiß, hinten grün) nach Zahlen sortiert bereitlegen. Wer sich zuletzt erschreckt hat, beginnt, dann im Uhrzeigersinn.</li>
   </ol>
 
-  <h2>Dein Zug: Karten spielen oder passen</h2>
+  <h2>Dein Zug: erst A oder B, dann C</h2>
   <div class="box grey">
-    <p><b>Keine Center Cards:</b> beliebige <b>1</b> Karte spielen. Sind alle Handkarten gleich, darf man alle auf einmal spielen.</p>
-    <p><b>Mit Center Cards:</b></p>
+    <p><b>A) Karten spielen.</b> Es liegen Center Cards:</p>
     <ul class="dia">
-      <li>Nadel auf <b>Up</b> ⇒ <b>höhere</b> Zahl als die Center Card(s). <b>Down</b> ⇒ <b>niedrigere</b>. Gleiche Zahl nie.</li>
-      <li>Nur <b>gleiche Zahlen</b> zusammen. Anzahl: <b>gleich viele</b> wie Center Cards <u>oder</u> <b>1 mehr</b> (2 Center Cards ⇒ 2 oder 3 Karten).</li>
-      <li>Die gespielten Karten werden die neuen Center Cards.</li>
-      <li>Zeigt eine gespielte Karte <b>Up</b> oder <b>Down</b>, Nadel entsprechend stellen. (Up: alle 1er, manche 3/7/9. Down: alle 10er, manche 2/4/8.)</li>
+      <li>Nadel auf <b>Up</b>: deine Zahl muss <b>höher</b> sein, auf <b>Down</b>: <b>niedriger</b>. Gleich geht nie.</li>
+      <li>Nur Karten <b>einer</b> Zahl, und zwar <b>gleich viele</b> wie Center Cards <u>oder</u> <b>genau 1 mehr</b>. Du musst nicht alle deine gleichen Karten spielen.</li>
     </ul>
-    <p><b>Passen:</b> erlaubt, auch wenn man könnte. Man bleibt im Spiel.</p>
-    <p>Passen nach dem letzten Ausspielen alle anderen: Center Cards beiseitelegen, der Letzte, der gespielt hat, spielt beliebige Karte(n) neu aus.</p>
+    <p><b>Keine Center Cards:</b> spiele <b>1</b> beliebige Karte. Nur wenn deine ganze Hand dieselbe Zahl zeigt, darfst du alle spielen.</p>
+    <p><b>Danach:</b> Zeigt eine gespielte Karte Up oder Down, Nadel dorthin stellen, sonst bleibt sie. Deine Karten sind die neuen Center Cards (oben auf die alten).</p>
+    <p><b>B) Passen,</b> auch wenn du könntest. Du bleibst in der Runde und darfst später wieder spielen.</p>
+    <p><b>C) Zugende:</b> Du <b>darfst</b> 1 Stapel der Revealed Row auf die Hand nehmen, immer den ganzen. Platz sofort vom Deck auffüllen, bis wieder 3 verschiedene Zahlen liegen.</p>
   </div>
-
-  <h2>Zugende</h2>
-  <p>Nach Spielen oder Passen darfst du <b>1 Stapel aus der Revealed Row</b> nehmen (immer den ganzen Stapel). Sofort mit neuen Karten auffüllen.</p>
-  <p><b>Stapel leer:</b> beiseitegelegte Karten und die Karten unter den aktuellen Center Cards mischen = neuer Stapel.</p>
-  <div class="foot">Kurzspielregel nach Engames „Ghost Lift“ (EN). Inoffiziell, ohne Gewähr.</div>
+  <div class="box"><p><b>Beispiel</b> (Skizze): Es liegen zwei 4er, die Nadel zeigt Up. Du brauchst also <b>2 oder 3 gleiche Karten ab 5</b>. Zwei 9er gehen. Eine einzelne 8 geht nicht (zu wenige), zwei 1er auch nicht (zu niedrig).</p></div>
+  <div class="foot">Kurzspielregel nach Engames „Ghost Lift“ (englische Ausgabe). Inoffiziell, ohne Gewähr.</div>
 </div>
 
 <!-- Panel 2 -->
 <div class="panel">
-  <div class="head">Ghost Lift – KSR (Seite 2 von 2)</div>
+  <div class="head">Ghost Lift – Rundenende, Spielende, Varianten</div>
+  <ul class="dia">
+    <li><b>Alle anderen haben gepasst?</b> Center Cards zur Seite legen. Wer zuletzt gespielt hat, spielt neu aus (es gilt „Keine Center Cards“).</li>
+    <li><b>Deck leer?</b> Zur Seite gelegte Karten und alle Karten <b>unter</b> den aktuellen Center Cards mischen, das ist das neue Deck.</li>
+  </ul>
 
   <h2>Rundenende</h2>
-  <p>Sobald jemand seine <b>letzte Karte</b> gespielt hat. Alle anderen werden heimgesucht:</p>
+  <p>Sobald jemand seine <b>letzte Handkarte spielt</b>. Alle anderen werden heimgesucht, <b>einmal je Zahl</b> auf der Hand (drei 5er zählen nur einmal):</p>
+  <table>
+    <tr><th style="width:46%">Ghost Token dieser Zahl vor dir</th><th>Was passiert</th></tr>
+    <tr><td>keiner</td><td>Token nehmen, <b>weiße</b> Seite oben (1-mal heimgesucht)</td></tr>
+    <tr><td>weiß</td><td>auf die <b>grüne</b> Seite drehen (2-mal heimgesucht)</td></tr>
+    <tr><td>grün</td><td><b>du verlierst</b> (3-mal heimgesucht)</td></tr>
+  </table>
+  <p>Niemand hat verloren? Ghost Tokens bleiben liegen, neue Runde: Karten neu austeilen und auslegen wie beim Aufbau (Annahme). Es beginnt, wer <b>links</b> von der Person sitzt, die fertig wurde.</p>
+
+  <h2>Spielende: Du verlierst, wenn …</h2>
   <ul class="arr">
-    <li>Je <b>Zahl</b> auf der Hand (nicht je Karte) 1 Ghost Token dieser Zahl, <b>weiße</b> Seite oben = 1× heimgesucht.</li>
-    <li>Liegt der Ghost Token dieser Zahl schon vor dir ⇒ auf die <b>grüne</b> Seite = 2× heimgesucht.</li>
+    <li>dich <b>dieselbe Zahl zum 3. Mal</b> heimsucht, <u>oder</u></li>
+    <li>du <b>3 oder mehr grüne</b> Ghost Tokens hast.</li>
   </ul>
-  <p>Neue Runde: Der linke Nachbar dessen, der fertig wurde, beginnt.</p>
+  <p>Alle anderen gewinnen. Trifft es mehrere zugleich, verliert, wer am stärksten heimgesucht ist: meiste grüne Tokens, dann höchste Zahl auf einem grünen, dann meiste weiße.</p>
 
-  <h2>Spielende – du verlierst, wenn …</h2>
-  <div class="box">
-    <ul class="dia">
-      <li>du von <b>derselben Zahl ein drittes Mal</b> heimgesucht wirst (grüner Ghost Token und die Zahl wieder auf der Hand), <u>oder</u></li>
-      <li>du <b>3 oder mehr grüne</b> Ghost Tokens gleichzeitig hast.</li>
-    </ul>
-    <p>Alle anderen gewinnen. Verlieren mehrere gleichzeitig: meiste grüne ⇒ höchste Zahl auf einem grünen Token ⇒ meiste weiße.</p>
-  </div>
-
-  <h2>2 Spieler</h2>
+  <h2>Zu zweit</h2>
   <ul class="dia">
-    <li>Je <b>10</b> Karten auf die Hand. Revealed Row mit <b>4</b> verschiedenen Zahlen.</li>
-    <li>Ziel: Den Gegner zum Passen zwingen und als Erster die Hand leeren.</li>
-    <li><b>Zugende:</b> Wer gespielt hat, <u>darf</u> 1 Stapel der Revealed Row nehmen. Wer <b>gepasst</b> hat, <u>muss</u> 1 Stapel nehmen, dann alle Center Cards beiseite, und wer zuletzt gespielt hat, spielt 1 Karte (oder alle, wenn alle gleich) neu aus.</li>
-    <li>Leere Plätze in der Revealed Row sofort auffüllen, bis wieder 4 Stapel liegen.</li>
+    <li>Je <b>10</b> Karten, Revealed Row mit <b>4</b> verschiedenen Zahlen (immer wieder auf 4 auffüllen).</li>
+    <li><b>Gespielt?</b> Du darfst 1 Stapel der Revealed Row nehmen.</li>
+    <li><b>Gepasst?</b> Du <b>musst</b> 1 Stapel nehmen. Dann kommen die Center Cards zur Seite, und die andere Person spielt neu aus: 1 Karte oder, wenn alle gleich sind, die ganze Hand.</li>
   </ul>
 
-  <h2>Vereinfachte Regeln (3–6 Spieler)</h2>
+  <h2>Vereinfachte Regeln (3–6 Personen)</h2>
   <ul class="dia">
-    <li>Je <b>8</b> Karten, <b>keine Revealed Row</b>.</li>
-    <li>Ohne Center Cards beliebig viele gleiche Karten spielen.</li>
-    <li>Mit Center Cards: beliebig viele gleiche Karten, die Anzahl der Center Cards ist egal (Up/Down gilt weiter).</li>
-    <li><b>Passen</b> ⇒ oberste Karte vom Stapel auf die Hand. Sonst am Zugende nichts nehmen.</li>
-  </ul>
-
-  <h2>Tipps</h2>
-  <ul class="dia">
-    <li>Mehrlinge sind stark: Sie zwingen die anderen, gleich viele oder mehr Karten zu legen.</li>
-    <li>Viele verschiedene Zahlen auf der Hand sind am Rundenende teuer.</li>
+    <li>Je <b>8</b> Karten, <b>keine</b> Revealed Row. Am Zugende nimmst du nichts.</li>
+    <li>Spiele <b>beliebig viele</b> gleiche Karten, egal wie viele Center Cards liegen (auch wenn keine liegen). Up/Down gilt weiter.</li>
+    <li><b>Passen:</b> Du musst 1 Karte vom Deck ziehen.</li>
   </ul>
 </div>
 </div>
