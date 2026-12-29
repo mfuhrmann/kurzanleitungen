@@ -56,6 +56,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `too-many-bones/` | Too Many Bones | |
 | `troublezrun/` | Troublezrun! Die Rache des Jellynators (2 Seiten) | ✓ Dez. 2026 |
 | `under-falling-skies/` | Under Falling Skies | |
+| `wer-wars/` | Wer war’s? (Ausgabe 2025, 2 Seiten) | |
 | `yami/` | Yami (2 Seiten, EN) + Vorlesetexte (Intro und Missionen, deutsch) | ✓ Dez. 2026 |
 
 „Am Tisch getestet“: in einer echten Partie benutzt und danach nach den offenen Fragen überarbeitet.
