@@ -5,7 +5,7 @@
 <title>Moytura – Kurzspielregel</title>
 <link rel="stylesheet" href="../ksr/ksr.css">
 <style>
-:root { --ksr-fs: 10.6pt; --ksr-lh: 1.25; --ksr-fs-head: 11.6pt; --ksr-fs-h2: 11.3pt; --ksr-fs-h3: 10.6pt; }
+:root { --ksr-fs: 10.5pt; --ksr-lh: 1.25; --ksr-fs-head: 11.5pt; --ksr-fs-h2: 11.2pt; --ksr-fs-h3: 10.5pt; }
 .skz { display: block; margin: 1mm auto; width: 100%;  }
 </style>
 </head>
@@ -91,13 +91,13 @@
 <h2>Zug der Enemy</h2>
 <ol>
 <li><b>Karte aufdecken</b> vom Stapel der Era. Farbe = Clan, <b>I oder II</b> unten links = Units je Space.</li>
-<li><b>Größte Gruppe</b> des Clans suchen: die meisten zusammenhängenden Spaces mit seinen Units (ohne Path nötig). Gleichstand: die mit mehr Units. Immer noch gleich: alle diese Gruppen, nacheinander.</li>
+<li><b>Größte Gruppe</b> des Clans suchen: die meisten zusammenhängenden Spaces mit seinen Units (benachbart genügt, auch ohne Path). Gleichstand: die mit mehr Units. Immer noch gleich: alle diese Gruppen, nacheinander. <b>Kleinere Gruppen expandieren nie.</b></li>
 <li><b>Expand:</b> I bzw. II Units auf <b>jeden</b> Space, für den alles gilt:<ul class="dia"><li>liegt neben der Gruppe</li><li>ist per <b>Path</b> mit ihr verbunden</li><li>enthält <b>keine Enemy unit</b>, egal welcher Clan (Followers hindern nicht)</li></ul></li>
 <li><b>Konflikte</b> wie bei dir, aber die Enemy units gehen in den Vorrat: <b>keine Beute</b>.</li>
 </ol>
 <svg class="skz" viewBox="0 0 340 140" font-family="Liberation Sans, Arial" text-anchor="middle" font-size="11.5"><defs><marker id="m3" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z"/></marker></defs><rect x="4" y="4" width="83" height="66" fill="#fff" stroke="#000" stroke-width="1.2"/><rect x="87" y="4" width="83" height="66" fill="#ddd" stroke="#000" stroke-width="1.2"/><rect x="170" y="4" width="83" height="66" fill="#ddd" stroke="#000" stroke-width="1.2"/><rect x="253" y="4" width="83" height="66" fill="#fff" stroke="#000" stroke-width="1.2"/><rect x="4" y="70" width="83" height="66" fill="#fff" stroke="#000" stroke-width="1.2"/><rect x="87" y="70" width="83" height="66" fill="#fff" stroke="#000" stroke-width="1.2"/><rect x="170" y="70" width="83" height="66" fill="#fff" stroke="#000" stroke-width="1.2"/><rect x="253" y="70" width="83" height="66" fill="#fff" stroke="#000" stroke-width="1.2"/><path d="M60 22L118 22" stroke="#000" stroke-width="3" stroke-dasharray="7 3"/><path d="M222 22L280 22" stroke="#000" stroke-width="3" stroke-dasharray="7 3"/><path d="M139 52L139 92" stroke="#000" stroke-width="3" stroke-dasharray="7 3"/><circle cx="128" cy="38" r="9.5" fill="#fff" stroke="#000" stroke-width="1.3"/><text x="128" y="42" text-anchor="middle" font-size="11.5" fill="#000" font-weight="bold">E</text><circle cx="212" cy="38" r="9.5" fill="#fff" stroke="#000" stroke-width="1.3"/><text x="212" y="42" text-anchor="middle" font-size="11.5" fill="#000" font-weight="bold">E</text><circle cx="294" cy="40" r="9.5" fill="#fff" stroke="#000" stroke-width="1.3"/><text x="294" y="44" text-anchor="middle" font-size="11.5" fill="#000" font-weight="bold">X</text><text x="40" y="46" text-anchor="middle" font-size="11.5" fill="#000" font-weight="bold">1: ja</text><text x="294" y="63" text-anchor="middle" font-size="11.5" fill="#000" font-weight="bold">2: nein</text><circle cx="108" cy="92" r="9.5" fill="#333" stroke="#000" stroke-width="1.3"/><text x="108" y="96" text-anchor="middle" font-size="11.5" fill="#fff" font-weight="bold">F</text><text x="128" y="115" text-anchor="middle" font-size="11.5" fill="#000" font-weight="bold">3: ja, dann</text><text x="128" y="128" text-anchor="middle" font-size="11.5" fill="#000" font-weight="bold">Konflikt</text><text x="211" y="108" text-anchor="middle" font-size="11.5" fill="#000" font-weight="bold">4: nein</text></svg>
 <p class="note">Grau = größte Gruppe, gestrichelt = Path. E = Unit des Clans, X = Unit eines anderen Clans, F = Follower. Space 2 ist schon von einer Enemy unit besetzt, zu Space 4 führt kein Path.</p>
-<p><b>Tipp:</b> erst Indicator tokens auf alle Ziele legen, dann durch Units ersetzen. <b>Kann der Clan nicht expandieren</b> (keine Units auf dem Plan oder kein passender Space): 2 Units zu seinem Stronghold marker, Zug zu Ende.</p>
+<p><b>Tipp:</b> erst Indicator tokens auf alle Ziele legen, dann durch Units ersetzen. <b>Kein passender Space</b> für die größte Gruppe oder keine Units des Clans auf dem Plan: 2 Units zu seinem Stronghold marker, Zug zu Ende.</p>
 <h2>Wertung (nach der 5. Enemy card jeder Era)</h2>
 <p>Je Region alle Einheiten zählen, die 3 Clans zusammen. „6 | 3“ = 6 Punkte für die meisten, 3 für die zweitmeisten. Wer allein ist, bekommt nur Platz 1.</p>
 <ul class="dia">
