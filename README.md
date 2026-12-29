@@ -4,7 +4,8 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 
 | Ordner | Inhalt | Am Tisch getestet |
 |---|---|---|
-| `ksr/` | Werkzeug: gemeinsames CSS, Vorlage, `build.sh` (Details in `ksr/README.md`) | |
+| `skill/` | Submodule [kurzanleitung-skill](https://github.com/mfuhrmann/kurzanleitung-skill): Claude-Code-Skill, der die KSRs erstellt | |
+| `ksr/` | Symlink auf `skill/assets/`: gemeinsames CSS, Vorlage, `build.sh` (Details in `ksr/README.md`) | |
 | `7-wonders-duel/` | 7 Wonders Duel + Pantheon | |
 | `abomination/` | Abomination: The Heir of Frankenstein | |
 | `age-of-galaxy/` | Age of Galaxy | |
@@ -62,6 +63,14 @@ Alle KSRs sind außerdem gegen die Regelhefte geprüft.
 
 Jeder Spielordner enthält nur die KSR (`.html` = Quelle, `.pdf` = Druckdatei).
 Die Original-Regelhefte liegen in `../erklaerbaer/regelwerke/`.
+
+Klonen mit Submodule, sonst fehlen CSS und `build.sh`:
+
+```sh
+git clone --recurse-submodules https://github.com/mfuhrmann/kurzanleitungen.git
+```
+
+(nachträglich: `git submodule update --init`)
 
 Alle PDFs neu bauen:
 

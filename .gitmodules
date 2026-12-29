@@ -1,0 +1,4 @@
+[submodule "skill"]
+	path = skill
+	url = https://github.com/mfuhrmann/kurzanleitung-skill.git
+	branch = main
