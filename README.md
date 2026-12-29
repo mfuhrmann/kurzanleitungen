@@ -17,7 +17,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `codenames/` | Codenames (2 Seiten) | |
 | `colt-express/` | Colt Express + Postkutsche & Pferde + 10 Jahre | |
 | `die-drachenzaehne/` | Die Drachenzähne (2 Seiten, für Erstspiel) | |
-| `el-dorado/` | Wettlauf nach El Dorado + Höhlen (2 Seiten) | |
+| `el-dorado/` | Wettlauf nach El Dorado + Höhlen-Variante (2 Seiten) | |
 | `el-grande/` | El Grande | |
 | `eter/` | Eter | |
 | `falsche-schlangen/` | Falsche Schlangen (2 Seiten) | |
