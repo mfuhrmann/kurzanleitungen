@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <title>Lone Wolves – Kurzspielregel</title>
 <link rel="stylesheet" href="../ksr/ksr.css">
-<style>:root { --ksr-fs: 9.1pt; --ksr-lh: 1.26; --ksr-fs-head: 9.8pt; --ksr-fs-h2: 9.8pt; --ksr-fs-h3: 9.1pt; }</style>
+<style>
+:root { --ksr-fs: 9.2pt; --ksr-lh: 1.22; --ksr-fs-head: 10.2pt; --ksr-fs-h2: 9.8pt; --ksr-fs-h3: 9.2pt; }
+svg.skz { display: block; width: 112mm; margin: 1mm auto; }
+</style>
 </head>
 <body>
 
@@ -12,84 +15,77 @@
 
 <!-- Panel 1 -->
 <div class="panel">
-  <div class="head">Lone Wolves (Pegasus) – KSR (Seite 1 von 2)</div>
-  <p><b>2 Spieler · Stichspiel · 13 Stiche.</b> Spielt Wölfe in 5 Gebiete. Gewonnene Stiche bringen Stärke, verlorene Stiche Narben mit Effekten. Am Ende gewinnt in jedem Gebiet die höchste Gesamtstärke dessen Gebietsplättchen. <b>Die meisten Punkte gewinnen.</b></p>
+  <div class="head">Lone Wolves – Aufbau und Stich</div>
+  <p><b>2 Personen · Stichspiel · 13 Stiche.</b> Ihr legt Wölfe an 5 Gebiete. Wer in einem Gebiet am Ende die höchste <b>Gesamtstärke</b> hat, bekommt dessen Punkte. Verlorene Stiche bringen <b>Narbenplättchen</b> mit Effekten: Verlieren kann sich lohnen!</p>
+
+  <h2>Ein Gebiet (von 5)</h2>
+  <svg class="skz" viewBox="0 0 456 204" font-family="Liberation Sans, Arial" text-anchor="middle" font-size="10.5"><rect x="150" y="46" width="130" height="112" fill="#fff" stroke="#000" stroke-width="1.5"/><path d="M20 46H150M280 46H420M20 158H150M280 158H420" stroke="#000" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="188" cy="61" r="9.5" fill="#fff" stroke="#000" stroke-dasharray="3 2"/><circle cx="215" cy="61" r="9.5" fill="#fff" stroke="#000" stroke-dasharray="3 2"/><circle cx="242" cy="61" r="9.5" fill="#fff" stroke="#000" stroke-dasharray="3 2"/><circle cx="188" cy="143" r="9.5" fill="#fff" stroke="#000" stroke-dasharray="3 2"/><circle cx="215" cy="143" r="9.5" fill="#fff" stroke="#000" stroke-dasharray="3 2"/><circle cx="242" cy="143" r="9.5" fill="#fff" stroke="#000" stroke-dasharray="3 2"/><path d="M163 102 l8 -13 h16 l8 13 l-8 13 h-16 Z" fill="#e4e4e4" stroke="#000"/><text x="179" y="106" font-weight="bold">7</text><circle cx="222" cy="89" r="9.5" fill="#fff" stroke="#000" /><circle cx="222" cy="113" r="9.5" fill="#888" stroke="#000" /><circle cx="246" cy="101" r="9.5" fill="#888" stroke="#000" /><rect x="168" y="3" width="28" height="38" rx="3" fill="#bbb" stroke="#000"/><text x="182" y="26" font-size="13" font-weight="bold">1</text><rect x="200" y="3" width="28" height="38" rx="3" fill="#fff" stroke="#000"/><text x="214" y="26" font-size="13" font-weight="bold">6</text><rect x="200" y="163" width="28" height="38" rx="3" fill="#fff" stroke="#000"/><text x="214" y="186" font-size="13" font-weight="bold">5</text><g text-anchor="start"><text x="292" y="26">Wölfe der anderen Person</text><text x="292" y="65">3 Rudelfelder (ihre Seite)</text><text x="292" y="93">1 helles Narbenfeld: offen</text><text x="292" y="113">2 dunkle Narbenfelder: verdeckt</text><text x="292" y="147">3 Rudelfelder (deine Seite)</text><text x="292" y="186">deine Wölfe</text></g><g text-anchor="end"><text x="142" y="26">Einsamer Wolf (Rückseite)</text><text x="142" y="105">Gebietsplättchen (Punkte)</text></g></svg>
+  <p>Gebiete und Farben: Höhle schwarz, Wüste hellbraun, Sumpf grün, Tundra weiß, Vulkan rot. 30 <b>Wölfe</b> (Karten): je Farbe Stärke 2–7. Lila Rückseite = <b>Einsamer Wolf</b>, Stärke 1.</p>
 
   <h2>Aufbau</h2>
   <ol>
-    <li>Gebietsplan zwischen euch, Seite <b>ohne Krallensymbol</b> (Standardspiel). Jeder hat eine lange Seite mit allen 5 Gebieten vor sich: Höhle (schwarz), Wüste (hellbraun), Sumpf (grün), Tundra (weiß), Vulkan (rot).</li>
-    <li>18 <b>Narbenplättchen</b> (rund, rosa, Rückseite mit Krallenspuren) verdeckt mischen: auf die <b>dunklen</b> Narbenfelder verdeckt, auf die <b>hellen</b> offen. Je Gebiet 2 verdeckt + 1 offen, die 3 übrigen ungesehen zurück.</li>
-    <li>5 <b>Gebietsplättchen</b> mischen, mit zufälliger Seite auf die Sechseckfelder.</li>
-    <li><b>Mond</b>- und <b>Blutmondplättchen</b> bereitlegen.</li>
-    <li>30 Wolfskarten mischen, je <b>13</b> auf die Hand, 4 ungesehen zurück in die Schachtel.</li>
-    <li>Wer am längsten in der Wildnis überleben würde, spielt den ersten Stich an.</li>
+    <li><b>Gebietsplan</b> zwischen euch, Seite <b>ohne</b> rotes Krallensymbol unten links.</li>
+    <li>18 <b>Narbenplättchen</b> (rund, Rückseite rosa mit Krallenspuren) verdeckt mischen, auf jedes Narbenfeld 1: dunkle Felder verdeckt, helle offen. 3 bleiben übrig und kommen ungesehen in die Schachtel.</li>
+    <li>5 <b>Gebietsplättchen</b> (Sechsecke) mischen, mit zufälliger Seite auf die Sechseckfelder.</li>
+    <li><b>Mondplättchen</b> (weißer Mond) und <b>Blutmondplättchen</b> (roter Mond) daneben.</li>
+    <li>Wölfe mischen, jeder bekommt <b>13</b>. 4 bleiben ungesehen in der Schachtel.</li>
+    <li>Wer am längsten in der Wildnis überleben könnte, spielt zuerst aus.</li>
   </ol>
 
   <h2>Ein Stich</h2>
   <div class="box grey">
-    <p><b>1. Anspiel:</b> 1 Wolf offen an ein <b>beliebiges</b> Gebiet legen (Farbe von Wolf und Gebiet egal). Seine Farbe ist die angespielte Farbe.</p>
-    <p><b>2. Zweiter Wolf:</b> <b>Farbzwang</b>: Hast du die angespielte Farbe, musst du sie spielen. Sonst frei. Ebenfalls an ein beliebiges Gebiet (auch dasselbe).</p>
-    <p><b>3. Auswertung:</b> Höchste Stärke in der angespielten Farbe (bzw. Trumpf, s. u.) gewinnt.</p>
-    <ul class="arr">
-      <li><b>Gewinner:</b> Wolf bleibt offen liegen (volle Stärke am Ende) und spielt den nächsten Stich an.</li>
-      <li><b>Verlierer:</b> Wolf umdrehen ⇒ <b>Einsamer Wolf</b> (Stärke 1). Aus dem Gebiet dieses Wolfs 1 Narbenplättchen nehmen (offen oder verdeckt, freie Wahl), ansehen und <b>sofort offen auf ein freies Rudelfeld</b> deiner Seite in einem Gebiet deiner Wahl legen. Keins mehr da ⇒ keins.</li>
-    </ul>
+    <p><b>1. Erster Wolf:</b> beliebigen Wolf offen auf deiner Seite an ein <b>beliebiges Gebiet</b> mit weniger als 6 Wölfen legen. Die Farbe <b>des Wolfs</b> (nicht des Gebiets) ist die angespielte Farbe.</p>
+    <p><b>2. Zweiter Wolf:</b> <b>Farbzwang</b>, wenn möglich in der angespielten Farbe, sonst beliebig. Das Gebiet wählst du genauso frei, auch dasselbe.</p>
+    <p><b>3. Wer gewinnt?</b> Höchster <b>Trumpf</b> (Seite 2). Ohne Trumpf im Stich: höchster Wolf der angespielten Farbe. <b>Ausnahme:</b> 2er schlägt 7er derselben Farbe.</p>
+    <p><b>4. Gewonnen:</b> Dein Wolf bleibt offen, du spielst den nächsten Stich an.</p>
+    <p><b>5. Verloren:</b> Dreh deinen Wolf um, er ist jetzt ein Einsamer Wolf. Nimm 1 Narbenplättchen von den <b>Narbenfeldern (Mitte) des Gebiets, an dem dieser Wolf liegt</b>, offen oder verdeckt. <b>Schau es an,</b> dann lege es sofort offen auf ein freies Rudelfeld deiner Seite in einem <b>beliebigen Gebiet</b>. Sind die Narbenfelder bei deinem Wolf leer, gehst du leer aus.</p>
   </div>
-
-  <h2>Besondere Wölfe</h2>
-  <p>Je Farbe Stärke 2–7.</p>
-  <table>
-    <tr><td class="k">2er</td><td>Liegt im selben Stich der <b>gleichfarbige 7er</b>, gewinnt der 2er.</td></tr>
-    <tr><td class="k">3er</td><td>Sofort 1 verdecktes Narbenplättchen im Gebiet dieses Wolfs aufdecken (bleibt dort liegen).</td></tr>
-  </table>
-
-  <h2>Gebietsgröße</h2>
-  <p>Höchstens <b>6 Wölfe</b> pro Gebiet (beide Seiten, Einsame Wölfe zählen mit). Volles Gebiet ⇒ dort keine Wölfe mehr anlegen. Narbenplättchen dürfen weiter hinein, solange Rudelfelder frei sind.</p>
-
-  <h2>Tipps</h2>
-  <ul class="dia">
-    <li>Verlieren ist nicht schlimm: Narben können viele Punkte bringen.</li>
-    <li>Den Wolf kann man in ein ganz anderes Gebiet legen als seine Farbe. Achte darauf, wo die Narben liegen, die du willst.</li>
-  </ul>
   <div class="foot">Kurzspielregel nach Pegasus Spiele „Lone Wolves“ (dt. Ausgabe 2025, v1.0). Inoffiziell, ohne Gewähr.</div>
 </div>
 
 <!-- Panel 2 -->
 <div class="panel">
-  <div class="head">Lone Wolves – KSR (Seite 2 von 2)</div>
+  <div class="head">Lone Wolves – Sonderregeln, Narben, Wertung</div>
 
-  <h2>Trumpf</h2>
+  <h2>Besondere Wölfe und volle Gebiete</h2>
   <ul class="dia">
-    <li>Zu Beginn gibt es keinen Trumpf.</li>
-    <li>Wird <b>zum ersten Mal</b> das letzte Narbenplättchen aus einem Gebiet genommen ⇒ <b>Mondplättchen</b> dorthin. Die Farbe dieses Gebiets ist <b>ab dem nächsten Stich</b> Trumpf.</li>
-    <li><b>Zum zweiten Mal</b> ⇒ <b>Blutmondplättchen</b> in dieses Gebiet. Ab dem nächsten Stich ist dessen Farbe Trumpf, der erste Trumpf gilt nicht mehr.</li>
-    <li>Trumpf schlägt alle anderen Farben (höchster Trumpf gewinnt). Der <b>Farbzwang bleibt</b>: angespielte Farbe bedienen, wenn möglich.</li>
+    <li><b>2er</b> schlägt den <b>7er derselben Farbe</b>, wenn beide im selben Stich liegen.</li>
+    <li><b>3er:</b> Beim Ausspielen sofort 1 verdecktes Narbenplättchen in dem Gebiet aufdecken, an dem er liegt. Es bleibt dort, wer verliert, darf trotzdem frei wählen.</li>
+    <li><b>Höchstens 6 Wölfe je Gebiet</b>, beide Seiten zusammen, Einsame Wölfe zählen mit. Narbenplättchen dürfen auch in volle Gebiete.</li>
   </ul>
 
-  <h2>Spielende und Wertung</h2>
-  <p>Nach 13 Stichen in jedem Gebiet die <b>Gesamtstärke</b> vergleichen: offene Wölfe mit ihrer Stärke, Einsame Wölfe 1, plus Narben-Effekte. Höchste Stärke erhält das <b>Gebietsplättchen</b> (und ggf. Mond/Blutmond dort). Gleichstand ⇒ niemand.</p>
-  <p><b>Punkte:</b> Gebietsplättchen + Mond + Blutmond + Punkte aus Narbenplättchen. Gleichstand ⇒ mehr Einsame Wölfe gewinnt.</p>
+  <h2>Trumpf</h2>
+  <p>Am Anfang gibt es keinen. Der Farbzwang gilt immer weiter.</p>
+  <ul class="arr">
+    <li>Das <b>erste Gebiet ohne Narbenplättchen auf den Narbenfeldern</b> bekommt das <b>Mondplättchen</b>. Seine Farbe ist ab dem nächsten Stich Trumpf.</li>
+    <li>Das <b>zweite</b> bekommt das <b>Blutmondplättchen</b>. Ab dem nächsten Stich ist nur noch dessen Farbe Trumpf, bis zum Spielende.</li>
+  </ul>
 
-  <h2>Narbenplättchen (je 2×)</h2>
-  <p>Runde rosa Plättchen (Rückseite mit Krallenspuren) für verlorene Stiche. Wirken auf einem Rudelfeld <b>deiner Seite</b> in diesem Gebiet. Links das Symbol: <b>„+Zahl“ = Stärke</b>, <b>„Zahl/“ = Punkte</b>.</p>
+  <h2>Narbenplättchen (jedes 2-mal)</h2>
+  <p>Sie wirken nur in dem Gebiet, in dem sie liegen („hier“). Links steht das Symbol auf dem Plättchen.</p>
   <table>
-    <tr><th colspan="2">Stärke (bei Spielende)</th></tr>
-    <tr><td class="k">+1 / graue Karte</td><td>+1 je eigenem Wolf hier (auch Einsame)</td></tr>
-    <tr><td class="k">+3</td><td>+3 hier</td></tr>
-    <tr><th colspan="2">Sofort (einmal beim Hinlegen)</th></tr>
-    <tr><td class="k">+ / lila Karte</td><td>1 Wolf aus der Schachtel ungesehen verdeckt (= Einsamer Wolf) auf deiner Seite anlegen. Gebiet voll ⇒ entfällt.</td></tr>
-    <tr><td class="k">Sechseck + Pfeil</td><td>Gebietsplättchen hier wenden (andere Punktzahl). Darf später erneut gewendet werden.</td></tr>
-    <tr><th colspan="2">Punkte (bei Spielende, auch ohne Gebietssieg)</th></tr>
-    <tr><td class="k">1 / graue Karte</td><td>+1 je eigenem Wolf hier (auch Einsame)</td></tr>
-    <tr><td class="k">2 / lila Karte</td><td>+2 je eigenem Einsamen Wolf hier</td></tr>
-    <tr><td class="k">2 / bunte Karten</td><td>+2 je eigenem offenen Wolf hier</td></tr>
-    <tr><td class="k">3 / Karte „2/3/4“</td><td>+3 je eigenem offenen Wolf mit Stärke 2, 3 oder 4 hier</td></tr>
-    <tr><td class="k">5 / Sechseck</td><td>+5, <b>nur</b> wenn du das Gebietsplättchen hier gewinnst</td></tr>
+    <tr><th colspan="2">Dunkelblau: Stärke am Spielende</th></tr>
+    <tr><td class="k">+1 / Karte</td><td>+1 Stärke je Wolf von dir hier (auch Einsame)</td></tr>
+    <tr><td class="k">+3</td><td>+3 Stärke hier</td></tr>
+    <tr><th colspan="2">Sofort beim Hinlegen</th></tr>
+    <tr><td class="k">+ / lila Karte</td><td>1 Wolf ungesehen aus der Schachtel als Einsamen Wolf auf deine Seite legen. Liegen hier schon 6 Wölfe, entfällt der Effekt.</td></tr>
+    <tr><td class="k">Sechseck, Pfeil</td><td>(rosa) Gebietsplättchen hier umdrehen, andere Punktzahl. Es kann später erneut gedreht werden.</td></tr>
+    <tr><th colspan="2">Cremeweiß: Punkte am Spielende, auch wenn du das Gebiet nicht gewinnst</th></tr>
+    <tr><td class="k">1 / Karte</td><td>1 Punkt je Wolf von dir hier (auch Einsame)</td></tr>
+    <tr><td class="k">2 / lila Karte</td><td>2 Punkte je Einsamem Wolf von dir hier</td></tr>
+    <tr><td class="k">2 / bunte Karten</td><td>2 Punkte je offenem Wolf von dir hier</td></tr>
+    <tr><td class="k">3 / Karte 2/3/4</td><td>3 Punkte je offenem Wolf von dir hier mit Stärke 2, 3 oder 4</td></tr>
+    <tr><td class="k">5 / Sechseck</td><td>5 Punkte, <b>nur wenn</b> du das Gebietsplättchen hier bekommst</td></tr>
   </table>
 
-  <h2>Fortgeschrittenenspiel</h2>
-  <p>Rückseite des Plans (Krallensymbol unten links), asymmetrische Gebiete. Beim Aufbau 1 zusätzliches verdecktes Narbenplättchen in den <b>Sumpf</b> (dort 4). Weniger Rudelfelder, dafür Felder <b>auf Gebietsgrenzen</b>: Ein Narbenplättchen dort wirkt in <b>beiden</b> Gebieten.</p>
+  <h2>Spielende nach 13 Stichen</h2>
+  <ol>
+    <li><b>Gesamtstärke</b> je Gebiet: offene Wölfe + 1 je Einsamem Wolf + dunkelblaue Narbenplättchen. Die höchste bekommt das Gebietsplättchen und, falls dort, Mond- oder Blutmondplättchen. <b>Gleichstand: niemand.</b></li>
+    <li><b>Punkte:</b> Gebietsplättchen + Mondplättchen 5 + Blutmondplättchen 3 + cremeweiße Narbenplättchen. Die meisten gewinnen. <b>Gleichstand:</b> mehr Einsame Wölfe.</li>
+  </ol>
 
+  <h2>Fortgeschrittenenspiel</h2>
+  <p>Planseite <b>mit</b> rotem Krallensymbol. In den Sumpf kommt beim Aufbau 1 verdecktes Narbenplättchen mehr (dort 4). Manche Rudelfelder liegen auf der <b>Grenze</b> zweier Gebiete: Das Narbenplättchen wirkt dann in <b>beiden</b>, auch mit Soforteffekt.</p>
 </div>
 </div>
 
