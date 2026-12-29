@@ -6,7 +6,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 |---|---|---|
 | `skill/` | Submodule [kurzanleitung-skill](https://github.com/mfuhrmann/kurzanleitung-skill): Claude-Code-Skill, der die KSRs erstellt | |
 | `ksr/` | Symlink auf `skill/assets/`: gemeinsames CSS, Vorlage, `build.sh` (Details in `ksr/README.md`) | |
-| `7-wonders-duel/` | 7 Wonders Duel + Pantheon | |
+| `7-wonders-duel/` | 7 Wonders Duel + Pantheon | ✓ Dez. 2026 |
 | `abomination/` | Abomination: The Heir of Frankenstein | |
 | `age-of-galaxy/` | Age of Galaxy | |
 | `among-cultists/` | Among Cultists | |

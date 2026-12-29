@@ -9,7 +9,7 @@
 .p { display: inline-block; background: #000; color: #fff; font-size: .8em; line-height: 1.2; padding: 0 .35em; border-radius: .3em; }
 svg.plan, svg.lay { display: block; margin: 1mm auto; }
 svg.plan { width: 130mm; }
-svg.lay { width: 118mm; }
+svg.lay { width: 108mm; }
 </style>
 </head>
 <body>
@@ -20,7 +20,7 @@ svg.lay { width: 118mm; }
 <!-- Panel 1 -->
 <div class="panel">
   <div class="head">7 Wonders Duel + Pantheon – Ziel, Plan, Aufbau (1/4)</div>
-  <p><b>2 Personen · 3 Zeitalter.</b> Ihr nehmt abwechselnd Karten aus einer gemeinsamen Auslage und baut damit Gebäude und Weltwunder. Alles Gebaute ist deine <b>Stadt</b>. <b class="p">P</b> = nur mit der Erweiterung Pantheon.</p>
+  <p><b>2 Personen · 3 Zeitalter.</b> Ihr nehmt abwechselnd Karten aus einer Auslage und baut damit eure <b>Stadt</b>: Gebäude und Weltwunder. <b class="p">P</b> = nur mit Erweiterung Pantheon.</p>
 
   <h2>3 Wege zum Sieg</h2>
   <table>
@@ -35,18 +35,19 @@ svg.lay { width: 118mm; }
 
   <h2>Militär und Forschung</h2>
   <ul class="dia">
-    <li><b>Je Schild</b> (rote Karten, Weltwunder) sofort 1 Feld zur gegnerischen Hauptstadt. Neuer Bereich mit Militär-Plättchen ⇒ Gegner verliert <b>2 bzw. 5 Münzen</b> (höchstens, was er hat), Plättchen in die Schachtel.</li>
-    <li><b>2 gleiche Forschungssymbole</b> ⇒ sofort 1 Fortschritts-Plättchen vom Plan wählen. Ist keins mehr da, gehst du leer aus.</li>
+    <li><b>Je Schild</b> (rote Karten, Weltwunder) sofort 1 Feld zur gegnerischen Hauptstadt. Bereich mit Militär-Plättchen erreicht ⇒ Gegner verliert <b>2 bzw. 5 Münzen</b> (höchstens, was er hat), Plättchen weg.</li>
+    <li><b>Forschungssymbole</b> stehen auf <b>grünen Karten</b> (dazu die Waage, Seite 3 und 4). Nur sie zählen für den Sieg mit 6 verschiedenen.</li>
+    <li><b>Fortschritts-Plättchen</b> (rund, grün) sind etwas anderes: die Belohnung für <b>2 gleiche</b> Symbole. Wähle sofort 1 der <b>offenen</b> vom Plan. Ist keins mehr da, gehst du leer aus.</li>
   </ul>
 
   <h2>Aufbau</h2>
   <ol>
     <li><b>Spielplan</b> zwischen euch, <b>Konflikt-Spielfigur</b> (rot) auf das Mittelfeld. 4 <b>Militär-Plättchen</b> (rot) auf die Felder „−2“ und „−5“.</li>
     <li><b class="p">P</b> 2 Weltwunder und 3 Fortschritts-Plättchen der Erweiterung (mit Stern neben dem Namen) zum Grundspiel mischen.</li>
-    <li><b>Fortschritts-Plättchen</b> (rund, grün) verdeckt mischen, <b>5</b> offen auf den Plan. Der Rest kommt in die Schachtel.</li>
+    <li><b>Fortschritts-Plättchen</b> mischen, <b>5 offen</b> auf den Plan, Rest in die Schachtel.</li>
     <li>Jeder bekommt <b>7 Münzen</b>.</li>
     <li>Aus jedem Zeitalter-Stapel ungesehen <b>3 Karten</b> in die Schachtel. In den 3. Stapel dann ungesehen <b>3 zufällige Gilden</b> mischen, <b class="p">P</b> stattdessen <b>3 zufällige Großtempel</b> (alle Gilden bleiben in der Schachtel).</li>
-    <li><b>Weltwunder wählen</b> (<b class="p">P</b> <b>erst nach Schritt 8</b>): Startspieler auslosen, 4 Weltwunder aufdecken. Startspieler nimmt 1, der andere 2, der Startspieler das letzte. Mit 4 weiteren wiederholen, jetzt beginnt der andere. Jeder hat 4.</li>
+    <li><b>Weltwunder wählen</b> (<b class="p">P</b> <b>erst nach Schritt 8</b>): Startspieler auslosen. <b>Runde 1:</b> 4 aufdecken, Startspieler nimmt 1, der andere 2, der Startspieler das letzte. <b>Runde 2:</b> 4 neue aufdecken, jetzt beginnt der andere. <b>Jeder hat am Ende 4.</b></li>
     <li><b class="p">P</b> <b>Pantheon-Spielplan</b> oben an den Spielplan, er <b>bleibt noch leer</b>. Darüber die <b>Götter</b>: je Mythologie (Rückseite) 1 verdeckter, gemischter Stapel. <b>Tor-Karte</b> und Rest daneben.</li>
     <li>Karten des <b>1. Zeitalters</b> auslegen, <b class="p">P</b> mit Mythologie-Plättchen (Seite 2). Der Startspieler beginnt.</li>
   </ol>
@@ -66,31 +67,37 @@ svg.lay { width: 118mm; }
   <div class="box grey">
     <p>Nimm <b>1 erreichbare Karte</b> (von keiner anderen bedeckt, auch nicht teilweise) für A, B oder C:</p>
     <p><b>A) Gebäude errichten:</b> Kosten zahlen, Karte offen in deine Stadt, nach Farben sortiert.</p>
-    <p><b>B) Abwerfen:</b> <b>2 Münzen + 1 je gelbem Gebäude</b> in deiner Stadt. Karte auf den Ablagestapel (jederzeit einsehbar).</p>
-    <p><b>C) Weltwunder errichten:</b> Kosten des <b>Weltwunders</b> zahlen, Karte verdeckt halb darunter schieben. Die Karte selbst hat keinen Effekt.</p>
-    <p><b class="p">P</b> <b>D) Karte des Pantheons aktivieren</b> (ab 2. Zeitalter, Seite 3). Dabei nimmst du <b>keine</b> Karte aus der Auslage.</p>
+    <p><b>B) Abwerfen (= verkaufen):</b> <b>2 Münzen + 1 je gelbem Gebäude</b> in deiner Stadt. Karte auf den Ablagestapel (jederzeit einsehbar).</p>
+    <p><b>C) Weltwunder errichten:</b> Kosten des <b>Weltwunders</b> zahlen, Karte verdeckt darunter schieben, sie hat keinen Effekt.</p>
+    <p><b class="p">P</b> <b>D) Karte des Pantheons aktivieren</b> (ab 2. Zeitalter, Seite 3), <b>ohne</b> Karte aus der Auslage.</p>
   </div>
-  <p><b>Danach</b> alle jetzt erreichbaren verdeckten Karten aufdecken.</p>
+  <p><b>Danach</b> alle jetzt erreichbaren verdeckten Karten aufdecken. <b class="p">P</b> Ein <b>Plättchen</b> darauf bekommt sofort, <b>wer aufdeckt</b>, nicht wer die Karte später nimmt.</p>
   <ul class="dia">
-    <li><b>„Noch 1 Zug“</b> (Kreispfeil): erst aufdecken, dann sofort noch ein Zug. Ist die Auslage leer, verfällt er.</li>
-    <li><b>Höchstens 7 Weltwunder</b> insgesamt: Ist das 7. errichtet, kommt das letzte ungebaute in die Schachtel.</li>
+    <li><b>„Noch 1 Zug“</b> (Kreispfeil): erst aufdecken, dann noch ein Zug. Verfällt bei leerer Auslage.</li>
+    <li><b>Höchstens 7 Weltwunder</b> insgesamt: Nach dem 7. kommt das letzte ungebaute weg.</li>
   </ul>
 
-  <p><b>Kartenfarben:</b> braun = Holz, Lehm, Stein · grau = Glas, Papyrus · blau = SP · grün = Forschungssymbole, SP · gelb = Münzen (einmalig beim Bau), Handel · rot = Schilde</p>
+  <p><b>Farben:</b> braun = Holz, Lehm, Stein · grau = Glas, Papyrus · blau = SP · grün = Forschung, SP · gelb = Münzen (einmalig beim Bau), Handel · rot = Schilde</p>
 
   <h2>Kosten bezahlen</h2>
   <ul class="dia">
-    <li><b>Ressourcen</b> (Holz, Lehm, Stein, Glas, Papyrus) musst du produzieren oder kaufen. Sie werden <b>nicht verbraucht</b>, sondern gelten in jedem Zug neu.</li>
+    <li><b>Ressourcen</b> (Holz, Lehm, Stein, Glas, Papyrus) produzierst oder kaufst du. Produzierte werden <b>nicht verbraucht</b>, sie gelten in jedem Zug neu.</li>
     <li><b>Münzen</b> in den Kosten gehen an die Bank. Nichts abgebildet = gratis.</li>
     <li><b>Kostenfrei:</b> Steht unter den Kosten ein <b>weißes Symbol</b> und du hast das Gebäude mit diesem Symbol (oben rechts im Farbbalken), zahlst du nichts.</li>
   </ul>
-  <div class="box">
-    <p><b>Handel: 1 fehlende Ressource kostet 2 Münzen + 1 je Einheit davon, die der Gegner mit braunen und grauen Karten produziert.</b> Zahlung an die Bank, beliebig viele je Zug. Gelbe Karten und Weltwunder des Gegners zählen nicht mit. Manche deiner gelben Karten senken den Preis fest auf 1 Münze (ab dem nächsten Zug).</p>
-    <p><b>Beispiel:</b> Dir fehlen 1 Lehm und 1 Papyrus. Der Gegner produziert 1 Lehm, keinen Papyrus: 3 + 2 = 5 Münzen.</p>
-  </div>
+  <table>
+    <tr><th colspan="2">Handel: Preis für 1 fehlende Einheit</th></tr>
+    <tr><td class="k">normal</td><td><b>2 Münzen + 1 je Einheit</b> davon, die der Gegner mit <b>braunen und grauen</b> Karten produziert</td></tr>
+    <tr><td class="k">deine gelbe Karte</td><td><b>fest 1 Münze</b> je abgebildeter Einheit, ab dem nächsten Zug</td></tr>
+  </table>
+  <p>Geld an die Bank, beliebig viele Käufe je Zug. Gelbe Karten und Weltwunder des Gegners zählen nicht. <b>Beispiel:</b> Dir fehlt 1 Stein, eine braune Karte des Gegners bringt 2 Stein: 2 + 2 = 4 Münzen.</p>
 
   <h2>Ende eines Zeitalters</h2>
-  <p>Auslage leer ⇒ nächstes Zeitalter auslegen, <b class="p">P</b> vor dem 2. das <b>Tor</b> (Seite 3). Steht die Konflikt-Spielfigur auf deiner Seite, <b>bestimmst du</b>, wer beginnt. In der Mitte: wer zuletzt gespielt hat.</p>
+  <ol>
+    <li><b class="p">P</b> Nur vor dem 2.: <b>Tor</b> ins Pantheon, alle Götter aufdecken (Seite 3).</li>
+    <li>Nächstes Zeitalter auslegen, <b class="p">P</b> im 2. mit Opfergaben. Alles andere bleibt, wie es ist.</li>
+    <li><b>Wer beginnt?</b> Steht die Konflikt-Spielfigur auf deiner Seite, <b>bestimmst du</b> es. In der Mitte beginnt, wer die letzte Karte gespielt hat.</li>
+  </ol>
 </div>
 </div>
 
@@ -110,15 +117,15 @@ svg.lay { width: 118mm; }
 
   <h2><b class="p">P</b> Aktion D: Karte des Pantheons aktivieren</h2>
   <ul class="dia">
-    <li><b>Kosten</b> neben der Karte: Es gilt die Zahl, deren Pfeil zu <b>deiner</b> Hauptstadt zeigt (nah 3, fern 8 Münzen). <b>Das Tor kostet das Doppelte.</b></li>
+    <li><b>Kosten</b> neben der Karte: Es gilt die Zahl, deren Pfeil zu <b>deiner</b> Hauptstadt zeigt (nah 3, fern 8 Münzen).</li>
     <li><b>Opfergaben</b> (auch mehrere) senken die Kosten einmalig und kommen dann in die Schachtel. Überschuss verfällt.</li>
     <li>Nimm die Karte, führe den Effekt aus, lege sie vor dir ab. Erlaubt auch, wenn der Effekt nichts bringt.</li>
   </ul>
   <table>
-    <tr><td class="k">Das Tor</td><td>Oberste Karte <b>jedes</b> Mythologie-Stapels aufdecken, 1 davon gratis aktivieren, den Rest verdeckt zurück.</td></tr>
+    <tr><td class="k">Das Tor</td><td>Kostet <b>das Doppelte</b> der Zahl. Dafür oberste Karte <b>jedes</b> Mythologie-Stapels aufdecken, 1 davon ohne weitere Kosten aktivieren, den Rest verdeckt zurück.</td></tr>
     <tr><th colspan="2">Mesopotamisch (grün): Forschung</th></tr>
     <tr><td class="k">Enki</td><td>Beim Aufdecken 2 zufällige Fortschritts-Plättchen aus der Schachtel offen darauf. Wer aktiviert, nimmt 1, das andere kommt zurück. Bei Tor/Göttlichem Theater nicht gewählt: beide zurück.</td></tr>
-    <tr><td class="k">Ishtar</td><td>Forschungssymbol Waage (wie Gesetzgebung)</td></tr>
+    <tr><td class="k">Ishtar</td><td>Forschungssymbol <b>Waage</b>: zählt für den Sieg mit 6, mit Gesetzgebung als Paar</td></tr>
     <tr><td class="k">Nisaba</td><td>Schlangen-Plättchen auf eine grüne Karte des Gegners: Du hast deren Symbol auch.</td></tr>
     <tr><th colspan="2">Phönizisch (gelb): Handel</th></tr>
     <tr><td class="k">Astarte</td><td>7 Münzen aus der Bank auf die Karte. Du darfst sie ausgeben, verlieren kannst du sie nicht. Am Ende <b>1&nbsp;SP je Münze</b> darauf (zählt nicht zur Schatzkammer).</td></tr>
