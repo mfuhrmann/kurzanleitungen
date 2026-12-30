@@ -4,81 +4,133 @@
 <meta charset="utf-8">
 <title>R.O.V.E. – Kurzspielregel</title>
 <link rel="stylesheet" href="../ksr/ksr.css">
-<style>:root { --ksr-fs: 10pt; --ksr-lh: 1.28; --ksr-fs-head: 10.6pt; --ksr-fs-h2: 10.6pt; --ksr-fs-h3: 10pt; }</style>
+<style>
+:root { --ksr-fs: 8.5pt; --ksr-lh: 1.2; --ksr-fs-head: 9.4pt; --ksr-fs-h2: 9.2pt; --ksr-fs-h3: 9pt; }
+svg { display: block; margin: 1mm auto; }
+svg text { font-family: "Liberation Sans", Arial, sans-serif; font-size: 3px; }
+svg.i { display: inline-block; margin: 0; width: 7mm; height: 3.6mm; vertical-align: middle; }
+</style>
 </head>
 <body>
+
+<!-- Bewegungssymbole -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="weit" viewBox="0 0 14 7"><path d="M1 3.5H12M8.6 0.8L12 3.5L8.6 6.2" fill="none" stroke="#000" stroke-width="1.4"/></symbol>
+    <symbol id="schub" viewBox="0 0 14 7"><path d="M1 3.5H11M11 0.4V6.6" fill="none" stroke="#000" stroke-width="1.6"/></symbol>
+    <symbol id="eins" viewBox="0 0 14 7"><path d="M1 3.5H8" stroke="#000" stroke-width="1.4"/><path d="M6.6 3.5L8.2 0.8H11.2L12.8 3.5L11.2 6.2H8.2Z"/></symbol>
+    <symbol id="sprung" viewBox="0 0 14 7"><path d="M1 3.5H12.4M9 0.8L12.4 3.5L9 6.2" fill="none" stroke="#000" stroke-width="1.4"/><path d="M1.4 3.5L4.2 0.7L7 3.5L4.2 6.3Z"/></symbol>
+    <marker id="p" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6Z"/></marker>
+  </defs>
+</svg>
 
 <div class="sheet">
 
 <!-- Panel 1 -->
 <div class="panel">
-  <div class="head">R.O.V.E. (Frosted Games / Button Shy) – KSR (Seite 1 von 2)</div>
-  <div class="box">
-    <p><b>Solo-Puzzle.</b> Schiebe die 6 Modulkarten so, dass sie das Muster der aktiven Mission bilden. Bewegungspunkte gibt es durch Ausspielen von Handkarten. <b>7 Missionen geschafft = gewonnen.</b> Geht nichts mehr (keine Punkte, Karten oder Effekte), hast du verloren.</p>
-  </div>
+  <div class="head">R.O.V.E. – KSR (Seite 1 von 2)</div>
+  <p><b>Solo-Puzzle ab 8 Jahren.</b> Verschiebe die 6 Module so, dass sie genau das Muster der aktiven Mission bilden. Bewegungspunkte dafür bekommst du, indem du Handkarten ausspielst. <b>7 Missionen abgeschlossen = gewonnen.</b> Reichen Bewegungspunkte, Handkarten und aktive Effekte dafür nicht mehr aus, hast du verloren.</p>
+
+  <h2>Karten und ihr Kreislauf</h2>
+  <ul class="dia">
+    <li><b>Modul</b> (6, farbiger Rand, Symbol in der Mitte): Seite mit schwarzem Feld und <b>Stern = aktiv</b>, mit rotem Feld und <b>X = inaktiv</b>.</li>
+    <li><b>Missions- und Bewegungskarte</b> (12): eine Seite <b>Mission</b> (Landschaft, Muster rechts oben), andere Seite <b>Bewegung</b> (lila, Blitz, 2 Zahlen).</li>
+  </ul>
+  <svg width="132mm" height="31mm" viewBox="0 0 132 31">
+    <g fill="#fff" stroke="#000" stroke-width="0.35">
+      <rect x="1" y="1" width="30" height="10"/><rect x="51" y="1" width="30" height="10"/><rect x="101" y="1" width="30" height="10"/>
+      <rect x="1" y="20" width="30" height="10" fill="#e4e4e4"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="16" y="5.2" font-weight="bold">Missionsdeck</text><text x="16" y="9">Mission oben</text>
+      <text x="66" y="5.2" font-weight="bold">Hand (max. 5)</text><text x="66" y="9">Bewegung zu dir</text>
+      <text x="116" y="5.2" font-weight="bold">Ablagestapel</text><text x="116" y="9">Bewegung oben</text>
+      <text x="16" y="24.2" font-weight="bold">aktive Mission</text><text x="16" y="28">bleibt liegen</text>
+      <text x="41" y="4.8">ziehen</text><text x="91" y="4.8">ausspielen</text>
+      <text x="80" y="18.4">Deck leer: Ablagestapel umdrehen, nicht mischen</text>
+    </g>
+    <text x="18" y="16.6">neue Mission</text>
+    <g fill="none" stroke="#000" stroke-width="0.4">
+      <path d="M31 6H50.6" marker-end="url(#p)"/><path d="M81 6H100.6" marker-end="url(#p)"/>
+      <path d="M16 11V19.6" marker-end="url(#p)"/>
+      <path d="M116 11V20H40V9H31.4" marker-end="url(#p)"/>
+    </g>
+  </svg>
 
   <h2>Aufbau</h2>
   <ol>
-    <li>6 Modulkarten mischen, offen (aktive Seite) als <b>2 Reihen à 3</b> auslegen = Modulzone.</li>
-    <li>12 Missions-/Bewegungskarten des Grundspiels mit der Missionsseite nach oben mischen = Missionsdeck. Oberste Karte über die Modulzone = <b>aktive Mission</b>. (Erweiterung bleibt in der Schachtel.)</li>
-    <li><b>5 Karten</b> auf die Hand, Bewegungsseite sichtbar. Schwer: 4, extrem schwer: 3.</li>
-    <li>Übersichtskarte bereitlegen.</li>
+    <li>Module mischen und mit der aktiven Seite oben zufällig als <b>2 Reihen zu je 3</b> auslegen = <b>Modulzone</b>.</li>
+    <li>Die 12 Missions- und Bewegungskarten mit der Missionsseite nach oben mischen = <b>Missionsdeck</b>. Oberste Karte über die Modulzone legen = erste <b>aktive Mission</b>. Die 6 Karten mit Baum-Symbol (Erweiterung) bleiben in der Schachtel.</li>
+    <li><b>5 Karten</b> vom Missionsdeck ziehen und so auf die Hand nehmen, dass du die Bewegungen siehst. <i>Schwieriges Spiel: 4, extrem schwieriges Spiel: 3.</i></li>
+    <li>Übersichtskarte (alle Effekte) bereitlegen.</li>
   </ol>
 
-  <h2>Bewegungskarte spielen</h2>
-  <ul class="dia">
-    <li>1 Handkarte offen ablegen ⇒ <b>Bewegungspunkte oben</b> auf der Karte.</li>
-    <li>Ist ihr <b>Modulmuster</b> (3 Felder, 1 festes Modul) <b>beim Ausspielen</b> erfüllt ⇒ stattdessen der <b>höhere Wert unten</b>.</li>
-    <li>Punkte mitzählen: Karte drehen, aktueller Wert zeigt nach oben.</li>
-    <li>Karte leer ⇒ mit Bewegung nach oben auf die Ablage. Restpunkte <b>verfallen</b>, wenn du eine neue Karte spielst oder eine Mission abschließt.</li>
-  </ul>
+  <p><b>Variante Belastungsprobe:</b> Start mit 5 Karten, Ziel <b>12 Missionen</b>. Bewertung: 0–7 Verloren im Weltall!? · 8–9 „Wenn ich groß bin, werde ich Asteroid. Oder so.“ · 10 Versuchsrakete in Ausbildung · 11 Beliebte Raumsonde · 12 Legendäre R.O.V.E.! <i>Ohne Erweiterung sind bei der 12. Mission alle 12 Karten Missionen, du hast dann keine Handkarten mehr.</i></p>
 
-  <h2>Bewegungspunkte ausgeben</h2>
-  <p>Je Punkt 1× die Bewegung, die <b>auf dem Modul</b> abgebildet ist, mit diesem Modul. Punkte frei aufteilen.</p>
-  <table>
-    <tr><td class="k">→ Pfeil</td><td>beliebig weit in Pfeilrichtung, darf über Module hinweg.</td></tr>
-    <tr><td class="k">⊣ Pfeil mit Querbalken</td><td>1 Platz, <b>schiebt</b> Module auf dem Weg 1 Platz mit (Kettenreaktion).</td></tr>
-    <tr><td class="k">kurzer dicker Pfeil</td><td>genau 1 Platz.</td></tr>
-    <tr><td class="k">Rauten-Doppelpfeil</td><td>beliebig weit, <b>muss</b> komplett über mind. 1 Modul springen (über eine Ecke reicht nicht).</td></tr>
-  </table>
-  <p class="note">„Beliebig weit“ kostet 1 Punkt, aber ohne Richtungswechsel.</p>
-  <div class="foot">Kurzspielregel nach Frosted Games „R.O.V.E.“ (dt. Ausgabe 2023). Inoffiziell, ohne Gewähr.</div>
+  <div class="box grey">
+    <p><b>Ablauf:</b> 1 Bewegungskarte ausspielen ➡ Bewegungspunkte ausgeben, davor, dazwischen oder danach Effekte nutzen ➡ nächste Karte ausspielen usw., bis die Mission abgeschlossen ist ➡ neue Mission.</p>
+  </div>
+
+  <h2>1. Bewegungskarte ausspielen</h2>
+  <ul class="dia">
+    <li>1 Handkarte offen vor dich legen. Du erhältst die Punkte <b>oben links</b>.</li>
+    <li>Ist das <b>Modulmuster</b> der Karte <b>in dem Moment</b> erfüllt, in dem du sie spielst, erhältst du <b>stattdessen</b> den höheren Wert <b>unten rechts</b>.</li>
+    <li>Das Muster zeigt 3 Felder: Auf dem Feld mit Symbol muss genau dieses Modul liegen, auf den 2 weißen Feldern beliebige. Die anderen 3 Module dürfen irgendwo liegen, auch auf dunklen Feldern. Nicht drehen oder spiegeln.</li>
+    <li><b>Punkte mitzählen:</b> Am Kartenrand sind Einkerbungen mit 1 bis 5 Strichen. Karte so drehen, dass deine Restpunkte nach oben zeigen.</li>
+    <li>Punkte verbraucht ⇒ Karte auf den Ablagestapel. Spielst du vorher eine neue Karte oder schließt die Mission ab, <b>verfallen</b> die Restpunkte, und die Karte kommt ebenfalls auf den Ablagestapel (Annahme).</li>
+  </ul>
+  <div class="foot">Kurzspielregel nach Frosted Games / Button Shy „R.O.V.E.“ (dt. Ausgabe 2023). Inoffiziell, ohne Gewähr.</div>
 </div>
 
 <!-- Panel 2 -->
 <div class="panel">
   <div class="head">R.O.V.E. – KSR (Seite 2 von 2)</div>
 
-  <h2>Positionierung</h2>
-  <ul class="dia">
-    <li>Gedachtes Raster (aus der Startauslage, unbegrenzt). Module immer genau auf einen Platz, nie versetzt, nie 2 auf einem Platz.</li>
-    <li>Jedes Modul muss die Gruppe berühren (Kante <b>oder Ecke</b>). Unterwegs darf es den Kontakt verlieren, das Ziel muss frei und angrenzend sein.</li>
-  </ul>
-
-  <h2>Modul-Effekte (je 1× pro Spiel)</h2>
-  <p>Vor oder nach einem Bewegungspunkt (nie mittendrin) beliebig viele Effekte nutzen, dann das Modul auf die <b>inaktive Seite</b> drehen. Es bleibt bis zum Spielende inaktiv (seine Bewegung bleibt).</p>
+  <h2>2. Bewegungspunkte ausgeben</h2>
+  <p>Je Punkt bewegst du 1 Modul 1× so, wie es die Pfeile um sein Symbol zeigen. Punkte beliebig auf Module aufteilen. Auch inaktive Module bewegen sich. „Beliebig weit“ kostet nur 1 Punkt, aber ohne Richtungswechsel.</p>
   <table>
-    <tr><td class="k">Gehirn</td><td>1 anderes Modul angrenzend an das Gehirn legen.</td></tr>
-    <tr><td class="k">Wirbel</td><td>den Wirbel auf einen freien Platz legen (Positionierung beachten).</td></tr>
-    <tr><td class="k">Laser</td><td>2 Module tauschen (auch mit dem Laser).</td></tr>
-    <tr><td class="k">Motor</td><td>1 Modul 1 Platz in beliebige Richtung (auch der Motor).</td></tr>
-    <tr><td class="k">Sensor</td><td>1 Bewegungskarte ziehen (Limit 5).</td></tr>
-    <tr><td class="k">Greifer</td><td>Effekt eines <b>angrenzenden</b> Moduls nutzen, ohne es umzudrehen, auch wenn es schon inaktiv ist. (Gehirn: an das Gehirn legen. Wirbel: der Wirbel zieht.)</td></tr>
+    <tr><td class="k"><svg class="i"><use href="#weit"/></svg></td><td><b>Beliebig weit</b>, darf über andere Module hinwegziehen.</td></tr>
+    <tr><td class="k"><svg class="i"><use href="#sprung"/></svg></td><td><b>Beliebig weit</b>, <b>muss</b> dabei komplett über mindestens 1 Modul hinwegziehen (diagonal über eine Ecke reicht nicht).</td></tr>
+    <tr><td class="k"><svg class="i"><use href="#eins"/></svg></td><td><b>1 Platz.</b></td></tr>
+    <tr><td class="k"><svg class="i"><use href="#schub"/></svg></td><td><b>1 Platz</b>, <b>schiebt</b> ein Modul im Weg 1 Platz mit, dieses auch alle weiteren, auf die es trifft.</td></tr>
+  </table>
+  
+  <h2>Positionierungsregeln (gelten immer, auch für Effekte)</h2>
+  <div class="two">
+  <div style="flex:1.75"><ul class="dia">
+    <li>Module liegen in einem gedachten, unbegrenzten Raster: <b>1 Modul je Platz</b>, nie versetzt.</li>
+    <li>Alle Module müssen <b>durchgehend verbunden</b> sein, über Kante <b>oder Ecke</b> (= angrenzend). Die Gruppe darf nicht in zwei Teile zerfallen.</li>
+    <li>Unterwegs darf ein Modul die Verbindung verlieren, das Ziel muss <b>frei</b> und <b>verbunden</b> sein.</li>
+  </ul></div>
+  <div><svg width="44mm" height="25mm" viewBox="0 0 44 25">
+    <path d="M1 7H43M1 13H43M1 19H43M10 1V25M19 1V25M28 1V25M37 1V25" stroke="#999" stroke-width="0.2"/>
+    <g fill="#bbb" stroke="#000" stroke-width="0.3"><rect x="10.5" y="1.5" width="8" height="5"/><rect x="10.5" y="7.5" width="8" height="5"/><rect x="19.5" y="7.5" width="8" height="5"/></g>
+    <g fill="#fff" stroke="#000" stroke-width="0.3" stroke-dasharray="1 0.6"><rect x="10.5" y="13.5" width="8" height="5"/><rect x="28.5" y="13.5" width="8" height="5"/><rect x="23.5" y="19.5" width="8" height="5"/></g>
+    <g text-anchor="middle"><text x="14.5" y="17">ja</text><text x="32.5" y="17">ja</text><text x="27.5" y="23">nein</text></g>
+  </svg></div>
+  </div>
+
+  <h2>Die 6 Module: Bewegung und Effekt</h2>
+  <p>Jeden Effekt darfst du <b>1× pro Partie</b> nutzen: vor oder nach einem Bewegungspunkt, nie mitten in einer Bewegung, auch mehrere hintereinander. Danach das Modul auf die <b>inaktive</b> Seite drehen.</p>
+  <table>
+    <tr><th>Modul</th><th style="width:25%">Bewegung</th><th>Effekt</th></tr>
+    <tr><td class="k">Gehirn (rosa)</td><td><svg class="i"><use href="#weit"/></svg> 4 gerade</td><td>1 anderes Modul angrenzend an das Gehirn legen.</td></tr>
+    <tr><td class="k">Laser (violett)</td><td><svg class="i"><use href="#weit"/></svg> alle 8</td><td>2 Module deiner Wahl tauschen die Plätze (eines darf der Laser sein).</td></tr>
+    <tr><td class="k">Sensor (türkis)</td><td><svg class="i"><use href="#weit"/></svg> 4 diagonale</td><td>1 Bewegungskarte ziehen (Handkartenlimit 5).</td></tr>
+    <tr><td class="k">Wirbel (blau)</td><td><svg class="i"><use href="#sprung"/></svg> alle 8</td><td>Den Wirbel auf einen freien Platz deiner Wahl legen.</td></tr>
+    <tr><td class="k">Greifer (orange)</td><td><svg class="i"><use href="#eins"/></svg> alle 8</td><td>Effekt eines <b>angrenzenden</b> Moduls nutzen, auch wenn es schon inaktiv ist. Nur der Greifer wird umgedreht. Der Effekt gilt für das andere Modul: Beim Gehirn ans Gehirn legen, beim Wirbel den Wirbel verlegen.</td></tr>
+    <tr><td class="k">Motor (grün)</td><td><svg class="i"><use href="#schub"/></svg> 4 gerade</td><td>1 Modul (auch der Motor) 1 Platz in 1 Richtung deiner Wahl verschieben.</td></tr>
   </table>
 
-  <h2>Mission abschließen</h2>
+  <h2>3. Mission abschließen</h2>
   <ul class="dia">
-    <li>Sobald alle 6 Module <b>exakt</b> das Missionsmuster bilden: Symbol-Module am vorgegebenen Platz, die anderen auf beliebigen hervorgehobenen Plätzen. <b>Nicht drehen oder spiegeln.</b></li>
-    <li>Nächste Karte vom Stapel versetzt darauf = neue Mission. Module bleiben liegen.</li>
-    <li>Weniger als 5 Handkarten ⇒ <b>1 Karte</b> ziehen. Limit immer 5.</li>
-    <li>Stapel leer ⇒ Ablage umdrehen (Missionen oben), <b>nicht mischen</b>.</li>
+    <li>Abgeschlossen, <b>sobald alle 6 Module genau das Muster</b> bilden: das Modul mit Symbol auf seinem Platz, die anderen beliebig auf den weißen Feldern. Muster nicht drehen oder spiegeln.</li>
+    <li>Oberste Karte vom Missionsdeck versetzt auf die alte Mission legen = neue aktive Mission. <b>Die Module bleiben liegen.</b></li>
+    <li>Danach bei weniger als 5 Handkarten <b>genau 1 Karte</b> vom Missionsdeck ziehen (nicht auf 5 auffüllen).</li>
   </ul>
 
-  <h2>Varianten</h2>
-  <ul class="dia">
-    <li><b>Faszinierende Flora:</b> 6 Karten ins Missionsdeck mischen. Ist ihr Muster erfüllt: Punkte und das angegebene Modul wieder auf aktiv drehen.</li>
-    <li><b>Belastungsprobe:</b> 5 Karten, <b>12 Missionen</b>. Wertung: 0–7 Verloren im Weltall · 8–9 Asteroid · 10 Versuchsrakete · 11 Beliebte Raumsonde · 12 Legendäre R.O.V.E.</li>
-  </ul>
+  <h2>Erweiterung „Faszinierende Flora“</h2>
+  <p>Die 6 Karten mit Baum-Symbol vor dem Ziehen ins Missionsdeck mischen. Punkte wie im Grundspiel (Annahme). Ist beim Ausspielen ihr Muster erfüllt, darfst du zusätzlich das angegebene Modul wieder auf <b>aktiv</b> drehen.</p>
 </div>
 </div>
 
