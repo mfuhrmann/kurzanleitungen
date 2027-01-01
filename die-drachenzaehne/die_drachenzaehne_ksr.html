@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <title>Die Drachenzähne – Kurzspielregel</title>
 <link rel="stylesheet" href="../ksr/ksr.css">
-<style>:root { --ksr-fs: 10.4pt; --ksr-lh: 1.3; --ksr-fs-head: 11pt; --ksr-fs-h2: 11pt; --ksr-fs-h3: 10.4pt; }</style>
+<style>
+:root { --ksr-fs: 11pt; --ksr-lh: 1.3; --ksr-fs-head: 12pt; --ksr-fs-h2: 12pt; --ksr-fs-h3: 11pt; }
+.panel:first-child li { margin: 0.9mm 0; }
+svg { display: block; margin: 1mm auto; }
+svg text { font-family: "Liberation Sans", Arial, sans-serif; font-size: 3.3px; text-anchor: middle; }
+svg .w { font-size: 4.4px; font-weight: bold; }
+</style>
 </head>
 <body>
 
@@ -13,34 +19,33 @@
 <!-- Panel 1 -->
 <div class="panel">
   <div class="head">Die Drachenzähne – KSR (Seite 1 von 2)</div>
-  <div class="box">
-    <p><b>Ziel:</b> In 8 Runden schickt jeder je einen Recken (1–8) zum Zähneputzen in die Drachenhöhle. Wer drankommt, bringt Pluspunkte. Wer gefressen wird, bringt Minuspunkte. <b>3–5 Spieler.</b> Die meisten Punkte gewinnen.</p>
-  </div>
+  <p><b>3–5 Spieler, 8 Runden.</b> In jeder Runde schickt jeder einen seiner Recken zum Zähneputzen in die Drachenhöhle. Wer putzt, bringt Pluspunkte. Wer gefressen wird, bringt Minuspunkte. Die meisten Punkte gewinnen.</p>
 
   <h2>Aufbau</h2>
   <ol>
-    <li>Die <b>8 Drachen</b> mit dem Symbol eurer Spielerzahl heraussuchen:
+    <li>Die <b>8 Drachenkarten</b> mit dem Symbol eurer Spielerzahl heraussuchen, die übrigen 6 kommen aus dem Spiel:
       <table>
-        <tr><td class="k">3 Spieler</td><td>Werte 7–14</td></tr>
-        <tr><td class="k">4 Spieler</td><td>Werte 10–17</td></tr>
-        <tr><td class="k">5 Spieler</td><td>Werte 13–20</td></tr>
+        <tr><th>Spieler</th><th>Symbol (laut Regelheft)</th><th>Drachen mit Wert</th></tr>
+        <tr><td class="k">3</td><td>000</td><td>7–14</td></tr>
+        <tr><td class="k">4</td><td>0000</td><td>10–17</td></tr>
+        <tr><td class="k">5</td><td>00000</td><td>13–20</td></tr>
       </table></li>
-    <li>Drachenhöhle zusammenbauen, die 8 Drachen gemischt und <b>verdeckt</b> hinein.</li>
-    <li>Jeder: <b>8 Recken (1–8)</b> einer Farbe auf die Hand (geheim) und eine Spielertafel.</li>
-    <li>Startspieler: wer zuletzt einen Drachen gesehen hat (oder der Jüngste).</li>
+    <li><b>Drachenhöhle</b> (Behälter für die Drachenkarten) zusammenbauen und in die Tischmitte stellen. Die 8 Drachen mischen und <b>verdeckt</b> hineinlegen.</li>
+    <li>Jeder nimmt die <b>8 Recken</b> (Karten mit Wert 1–8) einer Farbe geheim auf die Hand und legt eine <b>Spielertafel</b> vor sich.</li>
+    <li>Startspieler ist, wer zuletzt einen Drachen gesehen hat (oder der Jüngste).</li>
   </ol>
 
   <h2>Eine Runde</h2>
   <ol>
-    <li><b>Startspieler</b> schaut sich heimlich den obersten Drachen an und legt ihn zurück.</li>
-    <li>Er darf etwas über den Drachen sagen („sehr geduldig“, „beeilt euch“). <b>Lügen erlaubt!</b></li>
-    <li>Er legt seinen Recken <b>offen</b> aus.</li>
-    <li>Alle anderen legen gleichzeitig je einen Recken <b>verdeckt</b> aus.</li>
-    <li>Drache aufdecken, alle Recken aufdecken.</li>
-    <li>Auswerten (rechts).</li>
-    <li>Drache verdeckt beiseite. Der linke Nachbar wird Startspieler.</li>
+    <li>Der <b>Startspieler</b> sieht sich den obersten Drachen <b>geheim</b> an und legt ihn zurück in die Höhle.</li>
+    <li>Er darf den Drachen einschätzen („sehr geduldig“, „beeilt euch“). <b>Lügen ist erlaubt.</b></li>
+    <li>Er legt einen seiner Recken <b>offen</b> vor sich.</li>
+    <li>Alle anderen wählen je einen Recken und legen ihn gleichzeitig <b>verdeckt</b> vor sich.</li>
+    <li>Der Startspieler deckt den Drachen auf, dann decken die anderen ihre Recken auf.</li>
+    <li><b>Auswerten</b> (Seite 2): Jeder legt seinen Recken auf ein Feld seiner Spielertafel.</li>
+    <li>Den Drachen verdeckt an den Tischrand legen. Neuer Startspieler ist der <b>linke Nachbar</b> des bisherigen.</li>
   </ol>
-  <div class="foot">Kurzspielregel nach „Die Drachenzähne“. Inoffiziell, ohne Gewähr.</div>
+  <div class="foot">Kurzspielregel nach der Spielanleitung „Die Drachenzähne“. Inoffiziell, ohne Gewähr.</div>
 </div>
 
 <!-- Panel 2 -->
@@ -48,30 +53,45 @@
   <div class="head">Die Drachenzähne – KSR (Seite 2 von 2)</div>
 
   <h2>Auswertung</h2>
+  <p>Zählt die Werte <b>aller</b> ausgelegten Recken zusammen, auch den des Startspielers. Beginnt beim <b>kleinsten</b> und nehmt immer den nächsthöheren dazu. Sobald die Summe <b>größer</b> als der Drachenwert ist, schnappt das Maul zu.</p>
+  <table>
+    <tr><th>Der Recke …</th><th>Feld der Spielertafel</th><th>Punkte</th></tr>
+    <tr><td>kommt dran, Summe höchstens gleich dem Drachenwert: <b>geputzt</b></td><td class="k">lächelnd</td><td class="k">+ sein Wert</td></tr>
+    <tr><td>bringt die Summe über den Drachenwert: <b>gefressen</b></td><td class="k">traurig</td><td class="k">− sein Wert</td></tr>
+    <tr><td>wäre erst danach dran: <b>wartet noch</b></td><td class="k">neutral</td><td class="k">0</td></tr>
+  </table>
   <div class="box grey">
-    <p>Recken <b>vom kleinsten zum größten Wert</b> nacheinander aufsummieren:</p>
-    <ul class="dia">
-      <li>Solange die Summe den Drachenwert <b>nicht übersteigt</b>: geputzt! <b>+ Wert</b>, auf das lächelnde Feld.</li>
-      <li>Der Recke, mit dem die Summe den Drachenwert <b>übersteigt</b>: gefressen! <b>− Wert</b>, auf das traurige Feld.</li>
-      <li>Alle Recken danach: kamen nicht dran, <b>0 Punkte</b>, auf das neutrale Feld.</li>
-    </ul>
-    <p><b>Gleiche Werte</b> gehen gemeinsam ins Maul und zählen zusammen. Übersteigen sie gemeinsam, werden <b>alle</b> gefressen.</p>
+    <p><b>Gleiche Werte</b> gehen gemeinsam ins Maul und werden auf einmal dazugezählt. Sie landen immer auf demselben Feld: alle geputzt, alle gefressen oder alle warten noch.</p>
   </div>
 
   <h3>Beispiel 1: Drache 10, Recken 1, 4, 6, 8</h3>
-  <p>1 + 4 = 5 ⇒ beide geputzt (+1, +4). 5 + 6 = 11 &gt; 10 ⇒ die 6 wird gefressen (−6). Die 8 kam nicht dran (0).</p>
+  <svg width="132mm" height="21mm" viewBox="0 0 132 21">
+    <g stroke="#000" stroke-width="0.35">
+      <rect x="6" y="6" width="6" height="8" fill="#fff"/><rect x="12" y="6" width="24" height="8" fill="#fff"/>
+      <rect x="36" y="6" width="36" height="8" fill="#bbb"/><rect x="72" y="6" width="48" height="8" fill="#fff" stroke-dasharray="1.2 1"/>
+      <path d="M66 4.4V15.6" stroke-width="1"/>
+    </g>
+    <text class="w" x="9" y="11.6">1</text><text class="w" x="24" y="11.6">4</text><text class="w" x="51" y="11.6">6</text><text class="w" x="96" y="11.6">8</text>
+    <text x="66" y="3.4" font-weight="bold">Drache 10</text>
+    <text x="21" y="18.6">geputzt: +1, +4</text><text x="54" y="18.6">gefressen: −6</text><text x="96" y="18.6">wartet noch: 0</text>
+  </svg>
+  <p>1 + 4 = 5, das passt. 5 + 6 = 11 ist größer als 10.</p>
+
   <h3>Beispiel 2: Drache 10, Recken 3, 4, 4, 8</h3>
-  <p>3 ⇒ geputzt (+3). 3 + 4 + 4 = 11 &gt; 10 ⇒ <b>beide</b> 4er gefressen (je −4). Die 8 kam nicht dran (0).</p>
+  <svg width="132mm" height="21mm" viewBox="0 0 132 21">
+    <g stroke="#000" stroke-width="0.35">
+      <rect x="6" y="6" width="18" height="8" fill="#fff"/><rect x="24" y="6" width="24" height="8" fill="#bbb"/>
+      <rect x="48" y="6" width="24" height="8" fill="#bbb"/><rect x="72" y="6" width="48" height="8" fill="#fff" stroke-dasharray="1.2 1"/>
+      <path d="M66 4.4V15.6" stroke-width="1"/>
+    </g>
+    <text class="w" x="15" y="11.6">3</text><text class="w" x="36" y="11.6">4</text><text class="w" x="57" y="11.6">4</text><text class="w" x="96" y="11.6">8</text>
+    <text x="66" y="3.4" font-weight="bold">Drache 10</text>
+    <text x="15" y="18.6">geputzt: +3</text><text x="48" y="18.6">beide gefressen: je −4</text><text x="96" y="18.6">wartet noch: 0</text>
+  </svg>
+  <p>3 + 4 + 4 = 11 ist größer als 10. Die erste 4 würde allein noch passen, zählt aber zusammen mit der zweiten.</p>
 
   <h2>Spielende</h2>
-  <p>Nach <b>8 Runden</b> (alle Recken gespielt): lächelndes Feld minus trauriges Feld. Die meisten Punkte gewinnen, bei Gleichstand teilt man sich den Sieg.</p>
-
-  <h2>Taktik</h2>
-  <ul class="dia">
-    <li>Kleine Recken sind sicher, bringen aber wenig.</li>
-    <li>Große Recken bringen viel, wenn nur wenige vor ihnen dran sind. Werden sie gefressen, kosten sie aber auch viel.</li>
-    <li>Der Startspieler kennt den Drachen, seine Aussage kann aber gelogen sein.</li>
-  </ul>
+  <p>Das Spiel endet nach der <b>8. Runde</b>, wenn alle Recken gespielt sind. Jeder rechnet: Werte auf dem lächelnden Feld <b>minus</b> Werte auf dem traurigen Feld. Die meisten Punkte gewinnen. Bei Gleichstand teilt ihr euch den Sieg.</p>
 </div>
 </div>
 
