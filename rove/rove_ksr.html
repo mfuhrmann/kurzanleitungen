@@ -34,7 +34,7 @@ svg.i { display: inline-block; margin: 0; width: 7mm; height: 3.6mm; vertical-al
   <h2>Karten und ihr Kreislauf</h2>
   <ul class="dia">
     <li><b>Modul</b> (6, farbiger Rand, Symbol in der Mitte): Seite mit schwarzem Feld und <b>Stern = aktiv</b>, mit rotem Feld und <b>X = inaktiv</b>.</li>
-    <li><b>Missions- und Bewegungskarte</b> (12): eine Seite <b>Mission</b> (Landschaft, Muster rechts oben), andere Seite <b>Bewegung</b> (lila, Blitz, 2 Zahlen).</li>
+    <li><b>Missions- und Bewegungskarte</b> (12): eine Seite <b>Mission</b> (Landschaft, Muster rechts oben), andere Seite <b>Bewegung</b> (lila, Blitz, 2 Zahlen). Das <b>Missionsdeck</b> liefert beides: neue Missionen und deine Handkarten.</li>
   </ul>
   <svg width="132mm" height="31mm" viewBox="0 0 132 31">
     <g fill="#fff" stroke="#000" stroke-width="0.35">
@@ -87,7 +87,7 @@ svg.i { display: inline-block; margin: 0; width: 7mm; height: 3.6mm; vertical-al
   <div class="head">R.O.V.E. – KSR (Seite 2 von 2)</div>
 
   <h2>2. Bewegungspunkte ausgeben</h2>
-  <p>Je Punkt bewegst du 1 Modul 1× so, wie es die Pfeile um sein Symbol zeigen. Punkte beliebig auf Module aufteilen. Auch inaktive Module bewegen sich. „Beliebig weit“ kostet nur 1 Punkt, aber ohne Richtungswechsel.</p>
+  <p>Je Punkt bewegst du 1 Modul 1× so, wie es die Pfeile um sein Symbol zeigen. Punkte beliebig aufteilen. Auch inaktive Module bewegen sich. „Beliebig weit“ kostet nur 1 Punkt, ohne Abbiegen.</p>
   <table>
     <tr><td class="k"><svg class="i"><use href="#weit"/></svg></td><td><b>Beliebig weit</b>, darf über andere Module hinwegziehen.</td></tr>
     <tr><td class="k"><svg class="i"><use href="#sprung"/></svg></td><td><b>Beliebig weit</b>, <b>muss</b> dabei komplett über mindestens 1 Modul hinwegziehen (diagonal über eine Ecke reicht nicht).</td></tr>
@@ -111,11 +111,11 @@ svg.i { display: inline-block; margin: 0; width: 7mm; height: 3.6mm; vertical-al
   </div>
 
   <h2>Die 6 Module: Bewegung und Effekt</h2>
-  <p>Jeden Effekt darfst du <b>1× pro Partie</b> nutzen: vor oder nach einem Bewegungspunkt, nie mitten in einer Bewegung, auch mehrere hintereinander. Danach das Modul auf die <b>inaktive</b> Seite drehen.</p>
+  <p>Jeden Effekt darfst du <b>1× pro Partie</b> nutzen, nicht 1× pro Mission (Ausnahmen: Greifer, Erweiterung): vor oder nach einem Bewegungspunkt, nie mitten in einer Bewegung, auch mehrere hintereinander. Danach das Modul auf die <b>inaktive</b> Seite drehen. <b>Angrenzend = auch diagonal.</b></p>
   <table>
-    <tr><th>Modul</th><th style="width:25%">Bewegung</th><th>Effekt</th></tr>
+    <tr><th>Modul</th><th style="width:19%">Bewegung</th><th>Effekt</th></tr>
     <tr><td class="k">Gehirn (rosa)</td><td><svg class="i"><use href="#weit"/></svg> 4 gerade</td><td>1 anderes Modul angrenzend an das Gehirn legen.</td></tr>
-    <tr><td class="k">Laser (violett)</td><td><svg class="i"><use href="#weit"/></svg> alle 8</td><td>2 Module deiner Wahl tauschen die Plätze (eines darf der Laser sein).</td></tr>
+    <tr><td class="k">Laser (violett)</td><td><svg class="i"><use href="#weit"/></svg> alle 8</td><td>2 beliebige Module (auch der Laser) tauschen die Plätze.</td></tr>
     <tr><td class="k">Sensor (türkis)</td><td><svg class="i"><use href="#weit"/></svg> 4 diagonale</td><td>1 Bewegungskarte ziehen (Handkartenlimit 5).</td></tr>
     <tr><td class="k">Wirbel (blau)</td><td><svg class="i"><use href="#sprung"/></svg> alle 8</td><td>Den Wirbel auf einen freien Platz deiner Wahl legen.</td></tr>
     <tr><td class="k">Greifer (orange)</td><td><svg class="i"><use href="#eins"/></svg> alle 8</td><td>Effekt eines <b>angrenzenden</b> Moduls nutzen, auch wenn es schon inaktiv ist. Nur der Greifer wird umgedreht. Der Effekt gilt für das andere Modul: Beim Gehirn ans Gehirn legen, beim Wirbel den Wirbel verlegen.</td></tr>
@@ -123,11 +123,12 @@ svg.i { display: inline-block; margin: 0; width: 7mm; height: 3.6mm; vertical-al
   </table>
 
   <h2>3. Mission abschließen</h2>
-  <ul class="dia">
-    <li>Abgeschlossen, <b>sobald alle 6 Module genau das Muster</b> bilden: das Modul mit Symbol auf seinem Platz, die anderen beliebig auf den weißen Feldern. Muster nicht drehen oder spiegeln.</li>
-    <li>Oberste Karte vom Missionsdeck versetzt auf die alte Mission legen = neue aktive Mission. <b>Die Module bleiben liegen.</b></li>
-    <li>Danach bei weniger als 5 Handkarten <b>genau 1 Karte</b> vom Missionsdeck ziehen (nicht auf 5 auffüllen).</li>
-  </ul>
+  <p>Abgeschlossen, <b>sobald alle 6 Module genau das Muster</b> bilden: das Modul mit Symbol auf seinem Platz, die anderen beliebig auf den weißen Feldern. Muster nicht drehen oder spiegeln. Nach der 7. Mission (Belastungsprobe: 12.) hast du gewonnen, sonst der Reihe nach:</p>
+  <ol>
+    <li><b>Neue Mission:</b> Oberste Deckkarte versetzt auf die alte legen. <b>Module bleiben liegen.</b></li>
+    <li><b>Nachziehen:</b> Bei weniger als 5 Handkarten <b>genau 1 Karte</b> ziehen (nicht auf 5 auffüllen).</li>
+    <li><b>Weiterspielen</b>, auch wenn deine Hand vor dem Nachziehen leer war.</li>
+  </ol>
 
   <h2>Erweiterung „Faszinierende Flora“</h2>
   <p>Die 6 Karten mit Baum-Symbol vor dem Ziehen ins Missionsdeck mischen. Punkte wie im Grundspiel (Annahme). Ist beim Ausspielen ihr Muster erfüllt, darfst du zusätzlich das angegebene Modul wieder auf <b>aktiv</b> drehen.</p>
