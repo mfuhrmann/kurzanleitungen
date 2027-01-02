@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Blood Rage – Kurzspielregel</title>
+<link rel="stylesheet" href="../ksr/ksr.css">
+<style>
+:root { --ksr-fs: 8.8pt; --ksr-lh: 1.22; --ksr-fs-head: 9.8pt; --ksr-fs-h2: 9.8pt; --ksr-fs-h3: 9.1pt; }
+svg { display: block; margin: 1mm auto; }
+svg text { font-family: "Liberation Sans", Arial, sans-serif; font-size: 2.8px; text-anchor: middle; }
+td.c, th.c { text-align: center; }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+
+<!-- Panel 1 -->
+<div class="panel">
+  <div class="head">Blood Rage – KSR (Seite 1 von 4): Spielbrett, Clanbogen</div>
+  <p><b>2–4 Spieler, ab 14 Jahren.</b> Du führst einen Wikinger-Clan durch <b>3 Zeitalter</b>, während Ragnarök die Welt verschlingt. Ruhm bringen gewonnene Schlachten, Plündern, erfüllte Aufgaben, der Tod in Ragnarök und hohe Clan-Werte. <b>Wer am Ende den meisten Ruhm hat, gewinnt.</b></p>
+
+  <h2>Das Spielbrett</h2>
+  <svg width="116mm" height="56mm" viewBox="0 0 116 56">
+    <g stroke="#000" stroke-width="0.35">
+      <g fill="#fff" stroke-dasharray="1 0.7">
+        <ellipse cx="77" cy="6" rx="9" ry="5"/><ellipse cx="6.5" cy="20" rx="6" ry="6.5"/>
+        <ellipse cx="109.5" cy="36" rx="6" ry="6.5"/><ellipse cx="39" cy="50" rx="9" ry="5"/>
+      </g>
+      <g fill="#fff"><path d="M10 6H39V16L31 20H10Z"/><path d="M39 6H77V16H39Z"/><path d="M77 6H106V20H85L77 16Z"/></g>
+      <g fill="#d0d0d0"><path d="M10 20H31V36H10Z"/><path d="M10 36H31L39 40V50H10Z"/></g>
+      <g fill="#ececec"><path d="M85 20H106V36H85Z"/><path d="M85 36H106V50H77V40Z"/><path d="M39 40H77V50H39Z"/></g>
+      <path d="M39 16H77L85 20V36L77 40H39L31 36V20Z" fill="#fff" stroke-width="0.7"/>
+    </g>
+    <g font-weight="bold">
+      <text x="24" y="12">Myrkulor</text><text x="58" y="10.5">Elvagar</text><text x="92" y="12">Angerboda</text>
+      <text x="20.5" y="27.5">Gimle</text><text x="95.5" y="27.5">Muspelheim</text>
+      <text x="24" y="42.5">Andlang</text><text x="58" y="44.5">Utgard</text><text x="92" y="42.5">Horgr</text>
+      <text x="58" y="26.5">Yggdrasil</text>
+    </g>
+    <text x="24" y="15.5">3 Dörfer</text><text x="58" y="14">4 Dörfer</text><text x="92" y="15.5">5 Dörfer</text>
+    <text x="20.5" y="31">5 Dörfer</text><text x="95.5" y="31">5 Dörfer</text>
+    <text x="24" y="46">3 Dörfer</text><text x="58" y="48">3 Dörfer</text><text x="92" y="46">4 Dörfer</text>
+    <text x="58" y="30">keine Dörfer, unbegrenzt Platz</text>
+    <text x="77" y="4.6">Fjord</text><text x="5.3" y="21">Fjord</text><text x="110.8" y="37">Fjord</text><text x="39" y="53.6">Fjord</text>
+  </svg>
+  <ul class="dia">
+    <li><b>3 Regionen:</b> <b>Manheim</b> (gelb umrandet) = Myrkulor, Elvagar, Angerboda · <b>Alfheim</b> (grau) = Gimle, Andlang · <b>Jotunheim</b> (blau) = Muspelheim, Horgr, Utgard. Yggdrasil gehört zu keiner Region.</li>
+    <li><b>Dorf</b> (Kreis): Platz für genau 1 Spielfigur. Sind alle Dörfer besetzt, ist das Gebiet voll.</li>
+    <li><b>Benachbart</b> sind Gebiete mit gemeinsamer Grenze. Yggdrasil ist zu allen benachbart.</li>
+    <li><b>Fjord</b> (hell umrandetes Wasser): beliebig viele Schiffe. Ein Schiff zählt in <b>beiden</b> angrenzenden Gebieten mit. Jeder Effekt auf ein Gebiet trifft auch den angrenzenden Fjord. Ist eines der beiden Gebiete zerstört, bleibt der Fjord für das andere im Spiel (Bild Regelheft S. 19).</li>
+  </ul>
+
+  <h2>Dein Clanbogen</h2>
+  <table>
+    <tr><th>Clan-Wert</th><th class="c" colspan="6">Stufe 1 bis 6</th><th>Bedeutung</th></tr>
+    <tr><td class="k">Wut (Faust)</td><td class="c"><b>6</b></td><td class="c">7</td><td class="c">8</td><td class="c">9</td><td class="c">12</td><td class="c">12</td><td>Wut zu Beginn jedes Zeitalters</td></tr>
+    <tr><td class="k">Äxte</td><td class="c"><b>3</b></td><td class="c">4</td><td class="c">5</td><td class="c">6</td><td class="c">8</td><td class="c">8</td><td>Ruhm je gewonnener Schlacht</td></tr>
+    <tr><td class="k">Hörner (Helm)</td><td class="c"><b>4</b></td><td class="c">5</td><td class="c">6</td><td class="c">7</td><td class="c">10</td><td class="c">10</td><td>max. eigene Spielfiguren auf dem Spielbrett, auch Schiff und Monster</td></tr>
+    <tr><td class="k">Bonus am Ende</td><td class="c" colspan="3">–</td><td class="c" colspan="2">+10</td><td class="c">+20</td><td>Ruhm je Clan-Wert</td></tr>
+  </table>
+  <p class="note">Fett = Startwert. Steigt ein Wert um 1 Stufe, rückt sein Clanplättchen 1 Feld nach rechts.</p>
+  <div class="box grey">
+    <p><b>Achtung: Wut-Anzeige und Wut-Wert sind zweierlei.</b> Die <b>Wut-Anzeige</b> (rote Leiste 0–12) ist dein Guthaben, damit bezahlst du. Der <b>Wut-Wert</b> (Reihe mit Fäusten) sagt nur, wie viel du zu Beginn eines Zeitalters bekommst. Steigt er von 6 auf 7, hast du <b>jetzt</b> nicht mehr Wut, aber im nächsten Zeitalter 7.</p>
+  </div>
+  <div class="foot">Kurzspielregel nach CMON / Guillotine Games „Blood Rage“ (dt. Ausgabe 2015), Grundspiel. Inoffiziell, ohne Gewähr.</div>
+</div>
+
+<!-- Panel 2 -->
+<div class="panel">
+  <div class="head">Blood Rage – KSR (Seite 2 von 4): Figuren, Karten, Aufbau, Göttergaben</div>
+
+  <h2>Spielfiguren und ihr Kreislauf</h2>
+  <svg width="126mm" height="19mm" viewBox="0 0 126 19">
+    <defs><marker id="p" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6Z"/></marker></defs>
+    <g fill="#fff" stroke="#000" stroke-width="0.35"><rect x="1" y="1" width="28" height="10"/><rect x="51" y="1" width="28" height="10"/><rect x="97" y="1" width="28" height="10" fill="#e4e4e4"/></g>
+    <g font-weight="bold"><text x="15" y="5.2">Vorrat</text><text x="65" y="5.2">Spielbrett</text><text x="111" y="5.2">Walhall-Bogen</text></g>
+    <text x="15" y="9">am Clanbogen</text><text x="65" y="9">max. Hörner-Wert</text><text x="111" y="9">wartet dort</text>
+    <text x="40" y="4.8">Invasion</text><text x="88" y="4.8">getötet</text><text x="63" y="16.2">Phase 6: alle zurück in den Vorrat</text>
+    <g fill="none" stroke="#000" stroke-width="0.4"><path d="M29 6H50.6" marker-end="url(#p)"/><path d="M79 6H96.6" marker-end="url(#p)"/><path d="M111 11V17.6H15V11.4" marker-end="url(#p)"/></g>
+  </svg>
+  <ul class="dia">
+    <li><b>ST</b> = Stärke. <b>Krieger</b> (8): ST 1. <b>Anführer</b> (1): ST 3, Invasion ohne Wut-Kosten. <b>Schiff</b> (1): ST 2, steht nur in Fjorden und wird <b>nie bewegt</b>.</li>
+    <li><b>Monster</b> (graue Figuren) bekommst du über Monster-Aufrüstungen. Sie zählen als eigene Spielfiguren.</li>
+  </ul>
+
+  <h2>Karten</h2>
+  <ul class="dia">
+    <li><b>Kampfkarten</b> (rot): ST-Bonus (+) in der Schlacht, oft mit Sonderfähigkeit.</li>
+    <li><b>Aufgabenkarten</b> (grün): bringen in Phase 4 Ruhm und 1 Clan-Wert-Stufe, wenn sie erfüllt sind.</li>
+    <li><b>Aufrüstungskarten</b> (schwarz, ST im roten Kreis = Wut-Kosten): für Krieger, Anführer, Schiff, Monster oder Clan.</li>
+  </ul>
+
+  <h2>Aufbau</h2>
+  <ol>
+    <li><b>Clan:</b> Clanbogen nehmen, Figuren mit Basen in der Clanfarbe in den Vorrat, Ruhmmarker auf 0. Je 1 Clanplättchen auf das erste Feld von Wut, Äxte, Hörner (6/3/4), das vierte auf <b>6</b> der Wut-Anzeige.</li>
+    <li>Zeitalter-Bogen und Walhall-Bogen neben das Spielbrett legen, Monster daneben stellen.</li>
+    <li><b>Plünderungsplättchen</b> (quadratisch): das grün umrandete nach Yggdrasil, die 8 anderen verdeckt mischen, je 1 in jedes Gebiet, aufdecken.</li>
+    <li><b>Ragnarök-Plättchen</b> (8, rund) verdeckt mischen. Je 1 mit der Textseite nach oben auf die 3 Ragnarök-Felder des Zeitalter-Bogens. Das <b>Untergangsplättchen</b> in das Gebiet legen, das beim Ersten Zeitalter steht.</li>
+    <li>Weitere Ragnarök-Plättchen ziehen und mit der „Zerstört“-Seite (Feuer) in ihre Gebiete legen: zu viert <b>1</b>, zu dritt <b>2</b>, zu zweit <b>3</b>. Diese Gebiete sind komplett aus dem Spiel. Übrige Plättchen in die Schachtel.</li>
+    <li>Karten nach Rückseiten in 3 Zeitalter-Stapel sortieren. <b>Zu dritt</b> alle Karten mit 4+ aussortieren, <b>zu zweit</b> alle mit 3+ und 4+. Stapel einzeln mischen und verdeckt auf den Zeitalter-Bogen legen.</li>
+    <li>Sagamarker auf „Göttergaben“ des Ersten Zeitalters, er zeigt immer die aktuelle Phase. Startspieler ist, wer am weitesten im Norden geboren wurde.</li>
+  </ol>
+
+  <h2>Phase 1: Göttergaben (Draft)</h2>
+  <ul class="dia">
+    <li>Zweites und Drittes Zeitalter: eine aufgehobene Karte zuerst verdeckt auf deinen Clanbogen legen.</li>
+    <li>Jeder erhält <b>8 Karten</b> vom Stapel des aktuellen Zeitalters, der Rest kommt in die Schachtel. Alle wählen gleichzeitig 1 Karte, legen sie verdeckt auf ihren Clanbogen und geben die übrigen nach <b>links</b>. Wiederholen, bis jeder <b>6</b> gewählt hat. Die letzten 2 abwerfen.</li>
+    <li>Danach die 6 Karten (und ggf. die aufgehobene) auf die Hand nehmen.</li>
+    <li><b>Zu zweit:</b> immer 2 Karten wählen, dann weitergeben, insgesamt 3×.</li>
+    <li><b>Erste Partie</b> (Empfehlung): im Ersten Zeitalter nicht draften, sondern mit den 8 erhaltenen Karten spielen.</li>
+  </ul>
+  <p class="note">Abgeworfene Karten sind immer aus dem Spiel und kommen in die Schachtel.</p>
+</div>
+</div>
+
+<div class="sheet">
+
+<!-- Panel 3 -->
+<div class="panel">
+  <div class="head">Blood Rage – KSR (Seite 3 von 4): Aktionen</div>
+  <div class="box grey">
+    <p><b>Jedes der 3 Zeitalter:</b> 1. Göttergaben ➡ 2. Aktionen ➡ 3. Abwerfen ➡ 4. Aufgaben ➡ 5. Ragnarök ➡ 6. Walhall</p>
+  </div>
+
+  <h2>Phase 2: Aktionen</h2>
+  <ul class="dia">
+    <li>Zu Beginn stellt jeder seine <b>Wut-Anzeige</b> auf seinen <b>Wut-Wert</b>.</li>
+    <li>Ab dem Startspieler im Uhrzeigersinn: <b>genau 1 Aktion</b> je Zug, zuerst die Wut bezahlen. Dieselbe Aktion ist in späteren Zügen wieder erlaubt.</li>
+    <li><b>Bei 0 Wut keine Aktion mehr, auch keine kostenlose!</b> Aufgaben annehmen und Plündern also, solange du noch mindestens 1 Wut hast. An Schlachten anderer darfst du weiter teilnehmen.</li>
+    <li><b>Passen:</b> Wut-Anzeige auf 0, in dieser Phase keine Aktionen mehr.</li>
+    <li><b>Die Phase endet sofort</b>, wenn alle 0 Wut haben oder alle nicht zerstörten Gebiete erfolgreich geplündert sind, auch wenn noch jemand Wut übrig hat.</li>
+  </ul>
+
+  <table>
+    <tr><th>Aktion</th><th>Wut</th><th>Was passiert</th></tr>
+    <tr><td class="k">Invasion</td><td>ST der Figur, Anführer 0</td><td>1 Spielfigur aus dem Vorrat auf ein <b>freies Dorf</b>, das Schiff in einen beliebigen <b>Fjord</b>. <b>Nicht nach Yggdrasil.</b> Nur, solange du unter deinem Hörner-Wert bist (Figuren in Walhall zählen nicht).</td></tr>
+    <tr><td class="k">Marsch</td><td>1</td><td>Beliebig viele eigene Figuren aus <b>1 Gebiet</b> auf freie Dörfer in <b>1 anderem</b>, das nicht benachbart sein muss. Normalerweise der einzige Weg nach Yggdrasil außerhalb des Schlachtrufs. Keine Schiffe.</td></tr>
+    <tr><td class="k">Aufrüsten</td><td>ST der Karte</td><td>1 Aufrüstungskarte auf ein passendes Feld deines Clanbogens legen. Details unten.</td></tr>
+    <tr><td class="k">Aufgabe</td><td>0</td><td>1 Aufgabenkarte verdeckt auf dein Clansymbol legen, jederzeit ansehen erlaubt. Beliebig viele je Zeitalter, auch zweimal dieselbe (zählt dann doppelt).</td></tr>
+    <tr><td class="k">Plündern</td><td>0</td><td>1 noch ungeplündertes Gebiet angreifen, in dem du mindestens 1 Figur hast. Ein Schiff im angrenzenden Fjord genügt. Ablauf auf Seite 4.</td></tr>
+  </table>
+
+  <h2>Aufrüsten im Detail</h2>
+  <ul class="dia">
+    <li><b>Felder:</b> je 1 für Krieger, Anführer und Schiff, 2 für Monster, 3 für Clan. Ist das Feld belegt, kommt die alte Karte aus dem Spiel. Bei mehreren passenden Feldern wählst du.</li>
+    <li>Die Karte gilt <b>sofort und dauerhaft</b>, auch in den nächsten Zeitaltern. Bei Krieger, Anführer, Schiff und Monster ist die ST der Karte ab jetzt die ST aller deiner Figuren dieser Art.</li>
+    <li>Anführer und Schiff <b>behalten</b> ihre aufgedruckte Sonderfähigkeit (z. B. Anführer: Invasion ohne Kosten).</li>
+    <li>Gleiche Vorteile auf 2 Karten gelten beide.</li>
+    <li><b>Gratis-Invasion:</b> Nach einer Krieger-, Anführer-, Schiff- oder Monster-Aufrüstung darfst du mit <b>1</b> solchen Figur sofort ohne weitere Kosten invadieren. Sie muss in deinem Vorrat stehen, und dein Hörner-Wert muss reichen.</li>
+    <li><b>Monster:</b> Passende Figur in eine freie Basis deiner Clanfarbe stecken und in deinen Vorrat stellen. Höchstens 2. Ersetzt du eine Monsterkarte, kommt das alte Monster in die Schachtel.</li>
+  </ul>
+</div>
+
+<!-- Panel 4 -->
+<div class="panel">
+  <div class="head">Blood Rage – KSR (Seite 4 von 4): Plündern, Phasen 3–6, Ende</div>
+
+  <h2>Plündern</h2>
+  <ol>
+    <li><b>Schlachtruf:</b> Links vom aktiven Spieler beginnend darf reihum jeder (auch der aktive Spieler, auch bei 0 Wut) <b>1 Figur</b> aus einem <b>benachbarten</b> Gebiet auf ein freies Dorf des Gebiets bewegen, kostenlos. So lange reihum, bis alle Dörfer voll sind oder niemand mehr möchte. In Yggdrasil ist der Platz unbegrenzt. Keine Schiffe.<br>
+    <b>Kein Gegner</b> im Gebiet und im angrenzenden Fjord? Dann keine Schlacht: Belohnung nehmen, Plättchen umdrehen, aber <b>kein</b> Ruhm für einen Sieg.</li>
+    <li><b>Karten ausspielen:</b> Alle Figuren im Gebiet und im angrenzenden Fjord kämpfen mit. Jeder Beteiligte <b>muss</b> 1 Handkarte verdeckt legen (außer er hat keine), dann alle gleichzeitig aufdecken. Sonderfähigkeiten von Kampfkarten auswerten. Grüne und schwarze Karten sind erlaubt, haben aber keinen Effekt (Bluff).<br>
+    <b>Kampfkarten mit weiß unterlegtem Bonus</b> darf man jetzt zusätzlich spielen: aktiver Spieler zuerst, dann reihum, bis niemand mehr möchte.</li>
+    <li><b>Ausgang:</b> ST der beteiligten Figuren + Kampfkarten. Höchste Summe gewinnt. <b>Bei Gleichstand an der Spitze verlieren alle.</b></li>
+  </ol>
+  <table>
+    <tr><th>Sieger</th><th>Verlierer</th></tr>
+    <tr><td>Figuren bleiben. <b>Alle gespielten Karten abwerfen.</b> Ist es der aktive Spieler: <b>zuerst</b> Belohnung nehmen und Plättchen umdrehen. Danach in jedem Fall Ruhm in Höhe des <b>Äxte-Werts</b>.</td><td>Alle beteiligten Figuren (auch Schiffe) nach <b>Walhall</b>. <b>Alle gespielten Karten zurück auf die Hand.</b></td></tr>
+  </table>
+  <ul class="dia">
+    <li>Gewinnt nicht der aktive Spieler, bleibt das Gebiet ungeplündert und kann erneut geplündert werden.</li>
+    <li>Wer durch einen Karteneffekt alle Figuren verliert, bleibt beteiligt und kann mit seiner Kampfkarte noch gewinnen.</li>
+    <li><b>Belohnungen:</b> Faust = Wut-Wert, Axt = Äxte-Wert, Helm = Hörner-Wert je <b>+1 Stufe</b> · 5 = 5 Ruhm · Yggdrasil = <b>alle 3</b> Werte +1 Stufe. Eine Äxte-Stufe zählt schon für die eben gewonnene Schlacht.</li>
+  </ul>
+
+  <h2>Phasen 3 bis 6</h2>
+  <ul class="dia">
+    <li><b>3. Abwerfen:</b> Jeder darf höchstens <b>1 Handkarte</b> ins nächste Zeitalter mitnehmen. Im Dritten Zeitalter alle abwerfen.</li>
+    <li><b>4. Aufgaben:</b> Angenommene Aufgaben aufdecken. Erfüllt: Ruhm der Karte <b>und</b> 1 Clan-Wert deiner Wahl +1 Stufe. Nicht erfüllt: keine Strafe. Alle Aufgaben abwerfen.<br>
+    „Größte ST“ in einem Gebiet: ST deiner Figuren dort und im angrenzenden Fjord, mehr als <b>jeder einzelne</b> andere Clan. Gleichstand zählt nicht.</li>
+    <li><b>5. Ragnarök:</b> Plättchen des aktuellen Zeitalters mit der „Zerstört“-Seite in sein Gebiet legen, es ist ab jetzt aus dem Spiel. Alle Figuren dort und im angrenzenden Fjord kommen nach Walhall und bringen <b>ihrem Besitzer je 2 / 3 / 4 Ruhm</b> (Erstes / Zweites / Drittes Zeitalter). Untergangsplättchen ins nächste Gebiet legen.</li>
+    <li><b>6. Walhall:</b> Alle Figuren aus Walhall zurück in den Vorrat. Figuren auf dem Spielbrett bleiben stehen.</li>
+  </ul>
+  <p><b>Ende des Zeitalters:</b> Alle Plünderungsplättchen an ihrem Platz auf die Belohnungsseite drehen, Startspielermarker nach links, Sagamarker ins nächste Zeitalter.</p>
+
+  <h2>Spielende</h2>
+  <p>Nach dem Dritten Zeitalter: <b>+10 Ruhm</b> für jeden Clan-Wert auf Stufe 4 oder 5, <b>+20</b> (statt 10) auf Stufe 6. Der meiste Ruhm gewinnt. <i>Gleichstand: im Regelheft nicht geregelt.</i></p>
+</div>
+</div>
+
+</body>
+</html>

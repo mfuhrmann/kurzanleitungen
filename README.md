@@ -11,6 +11,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `age-of-galaxy/` | Age of Galaxy | |
 | `among-cultists/` | Among Cultists | |
 | `beer-bread/` | Beer & Bread (2 Seiten) | ✓ Dez. 2026 |
+| `blood-rage/` | Blood Rage (Grundspiel) | |
 | `carnival-of-monsters/` | Carnival of Monsters (2 Seiten) | |
 | `cena/` | Céna (2 Seiten, EN) | |
 | `clank/` | Clank! A Deck-Building Adventure | |
