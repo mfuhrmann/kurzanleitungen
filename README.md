@@ -44,7 +44,7 @@ Deutsche Kurzspielregeln (KSR) zu Brettspielen, A4 quer mit 2 A5-Seiten pro Blat
 | `pandemic/` | Pandemie (Neuauflage 2013, 7 Rollen) | |
 | `quicksand/` | Quicksand mit Level-Tabelle (2 Seiten) | |
 | `rivals/` | Rivals (ohne Drohnenmodus) | |
-| `rove/` | R.O.V.E. + Faszinierende Flora + Belastungsprobe (2 Seiten) | |
+| `rove/` | R.O.V.E. + Faszinierende Flora + Belastungsprobe (2 Seiten) | ✓ Jan. 2027 |
 | `skull-king/` | Skull King (Ravensburger-Ausgabe) | |
 | `sky-team/` | Sky Team + Flug-Logbuch-Module | |
 | `so-kleever/` | So Kleever! (2 Seiten) | |
